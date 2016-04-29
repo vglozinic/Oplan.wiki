@@ -7,7 +7,7 @@
 * [Skica](#7-skica)
 * [Prototip](#8-prototip)
 
-## 1. Korisnički zahtjevi
+## 1. Korisnički zahtjevi (Vedran Gložinić)
 Kako bismo što bolje simulirali naručioca odlučili smo na virtualoj ponudi za posao izdvojiti funkcionalnosti te sastaviti samo objašnjenje naručioca za zadani projekt.
 
 **Klijent**: Ministarstvo Obrane Republike Hrvatske
@@ -22,7 +22,7 @@ Aplikacija koju trebate izraditi treba omogućiti analitičarima i strategijskim
 
 MORH
 
-## 2. Use-case dijagram
+## 2. Use-case dijagram (Gabriel Ilić)
 U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 
 * **Prikaz izvještaja** – potrebno je prikazati izvještaje o planu napada koji će se odnositi na sam plan ili na podatke koji budu dodatno dostavljeni od klijenta
@@ -38,7 +38,7 @@ U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 **Opis dijagrama use-case**
 
 Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički postavljenih postrojbi po karti. 
-## 3. Dijagrami aktivnosti
+## 3. Dijagrami aktivnosti (Marta Fiorencis)
 ### Kreiranje novog plana
 ![DA1](http://imgur.com/MlBtgs9.png)
 ### Pokretanje animacije
@@ -54,17 +54,17 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ### Učitavanje plana
 ![DA7](http://i.imgur.com/Y5SJZ4j.png)
 
-## 4. Dijagrami slijeda
+## 4. Dijagrami slijeda (Vedran Gložinić)
 ### Dodavanje korisnika
 ![DS1](http://i.imgur.com/xkfbP0W.png)
 ### Kreiranje divizije
 ![DS2](http://i.imgur.com/6IEQJV8.png)
 
-## 5. Dijagram klasa
+## 5. Dijagram klasa (Marta Fiorencis, Gabriel Ilić)
 ![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)
-## 6. ERA dijagram
+## 6. ERA dijagram (Vedran Gložinić, Gabriel Ilić)
 ![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)
-## 7. Skica
+## 7. Skica (Gabriel Ilić)
 ![Skica](https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5)
-## 8. Prototip
+## 8. Prototip (Marta Fiorencis)
 <a href="https://www.youtube.com/watch?v=V6CqawfEe3o&feature=youtu.be" target="_blank">Poveznica na video prototipa</a>
