@@ -23,7 +23,6 @@ Aplikacija koju trebate izraditi treba omogućiti analitičarima i strategijskim
 S poštovanjem, MORH
 
 ## 2. Use-case dijagram
-![Use Case dijagram](http://i.imgur.com/KVj96pA.png)
 U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 
 * **Prikaz izvještaja** – potrebno je prikazati izvještaje o planu napada koji će se odnositi na sam plan ili na podatke koji budu dodatno dostavljeni od klijenta
@@ -33,6 +32,8 @@ U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 * **Kreiranje novog plana** – glavna mogućnost aplikacije koja uključuje stvaranje novog plana napada i planiranje puteva postrojbi na strateškoj karti
 * **Učitavanje postojećeg plana** – svaki spremljeni plan mora biti dostupan za učitavanje
 * **Spremanje u bazu podataka** -  svaki planirani plan mora se moći spremiti 
+
+![Use Case dijagram](http://i.imgur.com/KVj96pA.png)
 
 **Opis dijagrama use-case**
 
