@@ -24,7 +24,11 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 ![Vodopad](http://i.imgur.com/POZfkt4.png)
 
 ## 3. Projektni tim
-U ovom projektnom zadatku cilj je prepoznat
+| Član        | Uloga           | Opis rada  |
+| ------------- |-------------| -----|
+| Marta Fiorencis | Voditeljica i član razvojnog tima | $1600 |
+| Vedran Gložinić | Član razvojnog tima               |   $12 |
+| Gabriel Ilić    | Član razvojnog tima               |    $1 |
 
 ## 4. Korišteni alati
 U ovom projektnom zadatku cilj je prepoznat
