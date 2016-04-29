@@ -26,7 +26,9 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 ## 3. Projektni tim
 | Član        | Uloga           | Opis rada  |
 | ------------- |-------------| -----|
-| Marta Fiorencis | Voditeljica i član razvojnog tima | $1600 |
+| Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja
+Pokretanje animacije napada
+ |
 | Vedran Gložinić | Član razvojnog tima               |   $12 |
 | Gabriel Ilić    | Član razvojnog tima               |    $1 |
 
