@@ -20,7 +20,7 @@ Aplikacija koju trebate izraditi treba omogućiti analitičarima i strategijskim
 
 **Rok izrade**:  25. 6. 2016.
 
-S poštovanjem, MORH
+MORH
 
 ## 2. Use-case dijagram
 U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
