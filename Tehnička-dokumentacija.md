@@ -51,6 +51,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ![DA5](http://i.imgur.com/MGfIDeA.png)
 ### Spremanje u bazu
 ![DA6](http://i.imgur.com/GwVw6fN.png)
+### Učitavanje plana
+![DA7](http://i.imgur.com/Y5SJZ4j.png)
 
 ## 4. Dijagrami slijeda
 ### Dodavanje korisnika
