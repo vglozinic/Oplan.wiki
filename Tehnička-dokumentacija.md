@@ -43,6 +43,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ![DA1](http://imgur.com/MlBtgs9.png)
 ### Pokretanje animacije
 ![DA2](http://i.imgur.com/aiZB6jm.png)
+### Prikaži izvještaj
+![DA3](http://i.imgur.com/51TsyO3.png)
 
 ## 4. Dijagrami slijeda
 
