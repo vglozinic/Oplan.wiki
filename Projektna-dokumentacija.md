@@ -7,14 +7,14 @@
   * [Gantogram](##gantogram)
 * [Troškovi projekta](#6-troskovi-projekta)
 
-## 1. Ukratko o zadatku
+## 1. Ukratko o zadatku (Vedran Gložinić)
 U ovom projektnom zadatku cilj je prepoznati i ostvariti faze razvoja programskog rješenja na stvarnom primjeru. Ova projektna dokumentacija sadržat će sve informacije vezane uz metode, tehnike i postupke vezane uz razvoj sustava na kolegiju „Programsko Inžinjerstvo“. Naš zadatak bio je razviti aplikaciju koja će simulirati isporučeno rješenje pravog kupca. To znači da svaki korak naše izrade moramo detaljno i pravilno dokumentirati kako bi razvojni inžinjeri te korisnici naše aplikacije mogli detaljno saznati postupak izrade.  
 
 Cilj našeg projekta je izraditi aplikaciju koja bi uz simulirano kretanje jedinica na bojnom polju omogućavala stvaranje jedinstvenog plana napada te analizirala uspjeh, neuspjeh te rute napadnog područja. Više o samim ciljevima projekta biti će riječi kasnije.
 
 Za svrhu projekta podijelili smo uloge u timu. Naš tim se sastoji od tri člana, te svaki ima zadatak i rok za završetak istog. Osim toga, napravili smo projektni plan koji se sastoji od trošaka projekta, vremenskog plana projekta, plana podjele rada te približnog izračuna potreba resursa. Projekt smo izradili pomoću modernih alata koji uključuju Microsoft Office paket, Visual Studio tj. .NET framework te ostalim alatima potrebnim za izradu ovog projekta.
 
-## 2. Metodika razvoja
+## 2. Metodika razvoja (Vedran Gložinić)
 Za svrhe ovog seminara izabrali smo temu na kojoj će se temeljiti naša aplikacija. Pošto je ovo akademsko okruženje, primorani smo simulirati kupce i njihove zahtjeve. Osim same aplikacije, važna je i popratna dokumentacija. Ona opisuje unutrašnju logiku sustava koja nije vidljiva na površinskoj razini. Kako se informatička industrija mijenja, izrada aplikacija postaje sve važnije za civilno, a i za vojno tržište. Mi smo u ovom slučaju, pošto smo imali slobodan odabir, odabrali manje vojno tržište te odlučili za njega razviti aplikaciju.
 
 Naš zadatak bio je napraviti aplikaciju koja bi vojni analitičarima i strateškim stručnjacima pomogla u planiranju i pregledu vojnih akcija na stvarnim ili izmišljenim bojištima. Funkcionalnosti aplikacije omogućavale bi korisnicima da proučavaju kako se određene jedinice i postrojbe ponašaju u simuliranom okruženju pomoću predefiniranih parametara. U to se uključuju faktori poput brzine, izdržljivosti, namjene i terena na kojem se akcija odvija. Treba napomenuti da ova aplikacija ne prikazuje stvarno stanje, nego simulira bojište koje analitičari mogu prenjeti i iskoristiti u pravoj situaciji.
@@ -23,7 +23,7 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 
 ![Vodopad](http://i.imgur.com/POZfkt4.png)
 
-## 3. Projektni tim
+## 3. Projektni tim (Gabriel Ilić)
 | **Član**        | **Uloga**           | **Opis rada**  |
 | ------------- |-------------| -----|
 | Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja, pokretanje animacije napada |
@@ -32,7 +32,7 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 
 Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije te testirati i debugirati aplikaciju kada je završena. Član razvojnog tima Gabrijel Ilić će izraditi forme po naloženju dizajna kolege Gložinića, te će spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
 
-## 4. Korišteni alati
+## 4. Korišteni alati (Marta Fiorencis)
 | **Ime alata**        | **Opis**           | 
 | ----------------|-------------| 
 | Visual Paradigm | Program koji služi za modeliranje dijagrama korištenih u samom osmišljavanju i izradi projekta. | 
@@ -42,7 +42,7 @@ Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te �
 | GitHub klijent i web servis | Sustav za verzioniranje koda koji služi kako bi se naš rad jednostavno i brzo uskladio bez poteškoća neispravnih verzija | 
 | Microsoft Project 2016    | Alat koji služi za dizajniranje vremenskog i planskog dijela projekta te pomaže uskladiti zadatke i troškove | 
 
-## 5. Vremenski tijek
+## 5. Vremenski tijek (Vedran Gložinić, Marta Fiorencis)
 Svaki projekt treba se vremenski dizajnirati kako se ne bi odužio i kako bi sxe isporučio na vrijeme. Na prikazanom gantogramu vide se aktivnosti koje će se izvoditi tijekom rada ovog tima. Pošto je ovaj projekt rađen vodopadnom metodom razvoja, jedna aktivnost će se odviti neposretno prije druge, no moguće je da će doći do preklapanja u nekim dijelovima. To se događa zato jer jedan dio posla koji je preduvjet za slijedeći može odmah početi, te ne treba čekati nešto što se još odvija. Na taj način se smanjuje vrijeme rada i raspodjeljuju se resursi.
 
 ### Popis aktivnosti
@@ -62,7 +62,7 @@ Zadnja tj. treća faza sama je implementacija samog rješenja. Ona govori za seb
 
 Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme. Najduža stalna aktivnost je implementacija samih funkcionalnosti koja u komadu traje dva poslovna tjedna.
 
-## 6. Troškovi projekta
+## 6. Troškovi projekta (Vedran Gložinić, Gabriel Ilić)
 ![Sati rada](http://i.imgur.com/vD0Ml5l.png)
 
 Ovdje su prikazani resursci, njihovo početno i završno vrijeme, te sati rada koji su im zadani. Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu rada, te za njih nije uključena amortizacija i troškovi koje stvaraju. Sati koji su uloženi nisu jednaki za svakog člana tima zato jer su svakom članu date određene aktivnosti koje treba obaviti. Ove vrijednosti su približni pokazatelj koliko će sati svaki član tima uložiti na rad. Postoji mogućnost da će neki članovi tima u određenom razdoblju zbog nepredviđenih okolnosti biti spriječeni, pa će ostali morati preuzeti taj dio posla. Svi članovi tima isto tako ne rade uvijek skupa jer se neki poslovi preklapaju, pa i to utječe na odstupanje procijenjenog rada. Kao što znamo, stvarne vrijednosti se nikada ne mogu potpuno točno predvidjeti, no ovo je dovoljno blizu kako bi se mogao izraditi račun troškova. Najveći dio troškova se odnosi na izradu samog rješenja, tj. implementaciju aplikacije. Troškovi vezani za modeliranje i planiranje projekta su uglavnom ujednačeni.
