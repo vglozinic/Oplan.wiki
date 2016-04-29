@@ -22,8 +22,22 @@ Aplikacija koju trebate izraditi treba omogućiti analitičarima i strategijskim
 
 S poštovanjem, MORH
 
-
 ## 2. Use-case dijagram
+![Use Case dijagram](http://i.imgur.com/KVj96pA.png)
+U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
+
+* **Prikaz izvještaja** – potrebno je prikazati izvještaje o planu napada koji će se odnositi na sam plan ili na podatke koji budu dodatno dostavljeni od klijenta
+* **Pokretanje animacije napad**a – isplanirani plan potrebno je moći pokrenuti tako da se postrojbe miču po zadanim rutama te se grafički prikazuje njihovo napredovanje
+* **Rad s korisnicima** – otkrivene su dvije vrste korisnika, od kojih je jedna obični korisnici tj. djelatnici, analitičari, a druga je administrator koji daje pristup zaposlenicima
+* **Kreiranje nove divizije** – administrator bi u aplikaciju trebao moći napraviti novu postrojbu koja će se moći odabrati u planiranju
+* **Kreiranje novog plana** – glavna mogućnost aplikacije koja uključuje stvaranje novog plana napada i planiranje puteva postrojbi na strateškoj karti
+* **Učitavanje postojećeg plana** – svaki spremljeni plan mora biti dostupan za učitavanje
+* **Spremanje u bazu podataka** -  svaki planirani plan mora se moći spremiti 
+
+**Opis dijagrama use-case**
+
+Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički postavljenih postrojbi po karti. 
+
 
 ## 3. Dijagrami aktivnosti
 
