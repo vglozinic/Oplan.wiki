@@ -30,6 +30,8 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 | Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, kreiranje nove divizije     |
 | Gabriel Ilić    | Član razvojnog tima               | Kreiranje novog plana, učitavanje postojećeg plana, spremanje u bazu |
 
+Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije te testirati i debugirati aplikaciju kada je završena. Član razvojnog tima Gabrijel Ilić će izraditi forme po naloženju dizajna kolege Gložinića, te će spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
+
 ## 4. Korišteni alati
 U ovom projektnom zadatku cilj je prepoznat
 
