@@ -33,38 +33,38 @@ U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 * **Učitavanje postojećeg plana** – svaki spremljeni plan mora biti dostupan za učitavanje
 * **Spremanje u bazu podataka** -  svaki planirani plan mora se moći spremiti 
 
-![Use Case dijagram](http://i.imgur.com/KVj96pA.png)
+<a href="http://i.imgur.com/KVj96pA.png">![Use Case dijagram](http://i.imgur.com/KVj96pA.png)</a>
 
 **Opis dijagrama use-case**
 
 Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički postavljenih postrojbi po karti. 
 ## 3. Dijagrami aktivnosti (Marta Fiorencis)
 ### Kreiranje novog plana
-![DA1](http://imgur.com/MlBtgs9.png)
+<a href="http://imgur.com/MlBtgs9.png">![DA1](http://imgur.com/MlBtgs9.png)</a>
 ### Pokretanje animacije
-![DA2](http://i.imgur.com/aiZB6jm.png)
+<a href="http://i.imgur.com/aiZB6jm.png">![DA2](http://i.imgur.com/aiZB6jm.png)</a>
 ### Prikaži izvještaj
-![DA3](http://i.imgur.com/51TsyO3.png)
+<a href="http://i.imgur.com/51TsyO3.png">![DA3](http://i.imgur.com/51TsyO3.png)</a>
 ### Kreiranje divizije
-![DA4](http://i.imgur.com/nJs5YnI.png)
+<a href="http://i.imgur.com/nJs5YnI.png">![DA4](http://i.imgur.com/nJs5YnI.png)</a>
 ### Dodavanje korisnika
-![DA5](http://i.imgur.com/MGfIDeA.png)
+<a href="http://i.imgur.com/MGfIDeA.png">![DA5](http://i.imgur.com/MGfIDeA.png)</a>
 ### Spremanje u bazu
-![DA6](http://i.imgur.com/GwVw6fN.png)
+<a href="http://i.imgur.com/GwVw6fN.png">![DA6](http://i.imgur.com/GwVw6fN.png)</a>
 ### Učitavanje plana
-![DA7](http://i.imgur.com/Y5SJZ4j.png)
+<a href="http://i.imgur.com/Y5SJZ4j.png">![DA7](http://i.imgur.com/Y5SJZ4j.png)</a>
 
 ## 4. Dijagrami slijeda (Vedran Gložinić)
 ### Dodavanje korisnika
-![DS1](http://i.imgur.com/xkfbP0W.png)
+<a href=http://i.imgur.com/xkfbP0W.png"">![DS1](http://i.imgur.com/xkfbP0W.png)</a>
 ### Kreiranje divizije
-![DS2](http://i.imgur.com/6IEQJV8.png)
+<a href="http://i.imgur.com/6IEQJV8.png">![DS2](http://i.imgur.com/6IEQJV8.png)</a>
 
 ## 5. Dijagram klasa (Marta Fiorencis, Gabriel Ilić)
-![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)
+<a href="http://i.imgur.com/8CNiPiD.jpg">![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)</a>
 ## 6. ERA dijagram (Vedran Gložinić, Gabriel Ilić)
-![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)
+<a href="http://i.imgur.com/R53Qh6o.jpg">![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)</a>
 ## 7. Skica (Gabriel Ilić)
-![Skica](https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5)
+<a href="">![Skica](https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5)</a>
 ## 8. Prototip (Marta Fiorencis)
 <a href="https://www.youtube.com/watch?v=V6CqawfEe3o&feature=youtu.be" target="_blank">Poveznica na video prototipa</a>
