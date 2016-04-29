@@ -1,11 +1,11 @@
 * [Projektni zadatak](#1-projektni-zadatak)
 * [Metodika razvoja](#2-metodika-razvoja)
-* [Projektni tim]
-* [Korišteni alati]
-* [Vremenski tijek]
-  * [Popis aktivnosti]
-  * [Gantogram]
-* [Troškovi projekta]
+* [Projektni tim](#3-projektni-tim)
+* [Korišteni alati](#4-korišteni-alati)
+* [Vremenski tijek](#5-vremenski-tijek)
+  * [Popis aktivnosti](##popis-aktivnosti)
+  * [Gantogram](##gantogram)
+* [Troškovi projekta](#6-troskovi-projekta)
 
 ## 1. Projektni zadatak
 U ovom projektnom zadatku cilj je prepoznati i ostvariti faze razvoja programskog rješenja na stvarnom primjeru. Ova projektna dokumentacija sadržat će sve informacije vezane uz metode, tehnike i postupke vezane uz razvoj sustava na kolegiju „Programsko Inžinjerstvo“. Naš zadatak bio je razviti aplikaciju koja će simulirati isporučeno rješenje pravog kupca. To znači da svaki korak naše izrade moramo detaljno i pravilno dokumentirati kako bi razvojni inžinjeri te korisnici naše aplikacije mogli detaljno saznati postupak izrade.  
@@ -19,6 +19,24 @@ Za svrhe ovog seminara izabrali smo temu na kojoj će se temeljiti naša aplikac
 
 Naš zadatak bio je napraviti aplikaciju koja bi vojni analitičarima i strateškim stručnjacima pomogla u planiranju i pregledu vojnih akcija na stvarnim ili izmišljenim bojištima. Funkcionalnosti aplikacije omogućavale bi korisnicima da proučavaju kako se određene jedinice i postrojbe ponašaju u simuliranom okruženju pomoću predefiniranih parametara. U to se uključuju faktori poput brzine, izdržljivosti, namjene i terena na kojem se akcija odvija. Treba napomenuti da ova aplikacija ne prikazuje stvarno stanje, nego simulira bojište koje analitičari mogu prenjeti i iskoristiti u pravoj situaciji.
 
-Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nije moguće odabrati pravog vođu tima, pa smo bili prisiljeni postaviti sve članove u razvojni tim (Development Team). To znači da će svi članovi raditi određene zadatke, no niti jedan sam član neće biti voditelj tj. samo nadgledati druge članove. Za ovaj projekt odabrali smo vodopadnu metodu razvoja (Waterfall Development Process), no moguće je da će se u prvoj fazi koristiti metoda prototipa (Prototype Development Process). Ona na početku ukljućuje izradu manjeg prototipa aplikacije koji će se, ukoliko uspije, proširiti i opisati potrebnom dokumentacijom. 
+Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nije moguće odabrati pravog vođu tima, pa smo bili prisiljeni postaviti sve članove u razvojni tim (Development Team). To znači da će svi članovi raditi određene zadatke, no niti jedan sam član neće biti voditelj tj. samo nadgledati druge članove. Za ovaj projekt odabrali smo vodopadnu metodu razvoja (Waterfall Development Process). 
 
 ![Vodopad](http://i.imgur.com/POZfkt4.png)
+
+## 3. Projektni tim
+U ovom projektnom zadatku cilj je prepoznat
+
+## 4. Korišteni alati
+U ovom projektnom zadatku cilj je prepoznat
+
+## 5. Vremenski tijek
+U ovom projektnom zadatku cilj je prepoznat
+
+### Popis aktivnosti
+U ovom projektnom zadatku cilj je prepoznat
+
+### Gantogram
+U ovom projektnom zadatku cilj je prepoznat
+
+## 6. Troškovi projekta
+U ovom projektnom zadatku cilj je prepoznat
