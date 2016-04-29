@@ -21,7 +21,7 @@ Naš zadatak bio je napraviti aplikaciju koja bi vojni analitičarima i strateš
 
 Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nije moguće odabrati pravog vođu tima, pa smo bili prisiljeni postaviti sve članove u razvojni tim (Development Team). To znači da će svi članovi raditi određene zadatke, no niti jedan sam član neće biti voditelj tj. samo nadgledati druge članove. Za ovaj projekt odabrali smo vodopadnu metodu razvoja (Waterfall Development Process). 
 
-![Vodopad](http://i.imgur.com/POZfkt4.png)
+<a href="http://i.imgur.com/POZfkt4.png">![Vodopad](http://i.imgur.com/POZfkt4.png)</a>
 
 ## 3. Projektni tim (Gabriel Ilić)
 | **Član**        | **Uloga**           | **Opis rada**  |
@@ -47,7 +47,7 @@ Svaki projekt treba se vremenski dizajnirati kako se ne bi odužio i kako bi sxe
 
 ### Popis aktivnosti
 
-![Aktivnosti](http://i.imgur.com/xThj6yK.png)
+<a href="http://i.imgur.com/xThj6yK.png">![Aktivnosti](http://i.imgur.com/xThj6yK.png)</a>
 
 Ovaj projekt se odvija u tri faze. One su vremenski raspoređene kroz 64 dana (Petak 25.3.2016. do Srijeda 22.6.2016.) te to uz vikende otprilike iznosi 90 dana. To znači da se približno radi tri mjeseca, svaki dan od 8:00 do 17:00 sa jednim satom pauze. Za svaku aktivnost na slici je prikazano vrijeme u danima, početak aktivnosti, kraj aktivnosti, aktivnosti koje se moraju završiti prije promatrane aktivnosti te prosječna cijena za tu aktivnost. Treba napomenuti da u ovo vrijeme ne rade svi na projektu, te će broj radnih sati biti manji. To će biti detaljnije objašnjeno i prikazano u nastavku.
 
@@ -58,12 +58,12 @@ Druga faza obuhvaća samo modeliranje projekta. Promišljanje o zadatku nije dov
 Zadnja tj. treća faza sama je implementacija samog rješenja. Ona govori za sebe, u njoj se kodira i sastavlja aplikacija. Prije početka izrade modula potrebno je napisati važne algoritme i pseudokodove. Na implementaciji funkcionalnosti radi cijeli tim, te je ovo najduži i najzahtjevniji posao. Aplikacija po završetku izrade modula mora biti spojena, detaljno testirana i očišćena od bugova. Za to se daju dodatna dva tjedna kako bi se grubi moduli ispolirali do potpune funkcionalnosti. Kraj ove faze i projekta samoga označava završetak dokumentacije, zadnji sastanak tima i konačna isporuka. 
 
 ### Gantogram
-![Gantogram](http://i.imgur.com/cq4wwB2.png)
+<a href="http://i.imgur.com/cq4wwB2.png">![Gantogram](http://i.imgur.com/cq4wwB2.png)</a>
 
 Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme. Najduža stalna aktivnost je implementacija samih funkcionalnosti koja u komadu traje dva poslovna tjedna.
 
 ## 6. Troškovi projekta (Vedran Gložinić, Gabriel Ilić)
-![Sati rada](http://i.imgur.com/vD0Ml5l.png)
+<a href="http://i.imgur.com/vD0Ml5l.png">![Sati rada](http://i.imgur.com/vD0Ml5l.png)</a>
 
 Ovdje su prikazani resursci, njihovo početno i završno vrijeme, te sati rada koji su im zadani. Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu rada, te za njih nije uključena amortizacija i troškovi koje stvaraju. Sati koji su uloženi nisu jednaki za svakog člana tima zato jer su svakom članu date određene aktivnosti koje treba obaviti. Ove vrijednosti su približni pokazatelj koliko će sati svaki član tima uložiti na rad. Postoji mogućnost da će neki članovi tima u određenom razdoblju zbog nepredviđenih okolnosti biti spriječeni, pa će ostali morati preuzeti taj dio posla. Svi članovi tima isto tako ne rade uvijek skupa jer se neki poslovi preklapaju, pa i to utječe na odstupanje procijenjenog rada. Kao što znamo, stvarne vrijednosti se nikada ne mogu potpuno točno predvidjeti, no ovo je dovoljno blizu kako bi se mogao izraditi račun troškova. Najveći dio troškova se odnosi na izradu samog rješenja, tj. implementaciju aplikacije. Troškovi vezani za modeliranje i planiranje projekta su uglavnom ujednačeni.
 
