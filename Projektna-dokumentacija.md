@@ -1,5 +1,5 @@
 * [Projektni zadatak](#1-projektni-zadatak)
-* [Metodika razvoja]
+* [Metodika razvoja](#2-metodika-razvoja)
 * [Projektni tim]
 * [Korišteni alati]
 * [Vremenski tijek]
