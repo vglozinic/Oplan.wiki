@@ -8,7 +8,7 @@ Vedran Gložinić - 41895/13-R
 
 Gabriel Ilić - 42018/13-R 
 
-*Svi studenti su redovni
+*Svi studenti su redovni*
 ## Dokumentacija aplikacije
 [Tehnička dokumentacija](https://github.com/foivz/r16048/wiki/Tehni%C4%8Dka-dokumentacija)
 
