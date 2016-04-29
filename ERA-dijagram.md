@@ -1,1 +1,0 @@
-![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)
