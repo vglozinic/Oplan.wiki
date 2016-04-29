@@ -47,6 +47,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ![DA3](http://i.imgur.com/51TsyO3.png)
 ### Kreiranje divizije
 ![DA4](http://i.imgur.com/nJs5YnI.png)
+### Dodavanje korisnika
+![DA5](http://i.imgur.com/MGfIDeA.png)
 
 ## 4. Dijagrami slijeda
 ### Dodavanje korisnika u bazu
