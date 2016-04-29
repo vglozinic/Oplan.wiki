@@ -24,7 +24,7 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 ![Vodopad](http://i.imgur.com/POZfkt4.png)
 
 ## 3. Projektni tim
-| Član        | Uloga           | Opis rada  |
+| **Član**        | **Uloga**           | **Opis rada**  |
 | ------------- |-------------| -----|
 | Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja, pokretanje animacije napada |
 | Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, kreiranje nove divizije     |
@@ -33,7 +33,14 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije te testirati i debugirati aplikaciju kada je završena. Član razvojnog tima Gabrijel Ilić će izraditi forme po naloženju dizajna kolege Gložinića, te će spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
 
 ## 4. Korišteni alati
-U ovom projektnom zadatku cilj je prepoznat
+| **Ime alata**        | **Opis**           | 
+| ----------------|-------------| 
+| Visual Paradigm | Program koji služi za modeliranje dijagrama korištenih u samom osmišljavanju i izradi projekta. | 
+| Microsoft Visual Studio | .NET Razvojni okvir (Framwork) za izradu same aplikacije pomoću programskog jezika C# i Windows Forms | 
+| Microsoft SQL Server    | Program za izradu i održavanje baze podataka | 
+| Microsoft Word 2016 | Alat za oblikovanje teksta | 
+| GitHub klijent i web servis | Sustav za verzioniranje koda koji služi kako bi se naš rad jednostavno i brzo uskladio bez poteškoća neispravnih verzija | 
+| Microsoft Project 2016    | Alat koji služi za dizajniranje vremenskog i planskog dijela projekta te pomaže uskladiti zadatke i troškove | 
 
 ## 5. Vremenski tijek
 U ovom projektnom zadatku cilj je prepoznat
