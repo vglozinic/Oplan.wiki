@@ -53,6 +53,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ## 4. Dijagrami slijeda
 ### Dodavanje korisnika
 ![DS1](http://i.imgur.com/xkfbP0W.png)
+### Kreiranje divizije
+![DS2](http://i.imgur.com/6IEQJV8.png)
 
 ## 5. Dijagram klasa
 ![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)
