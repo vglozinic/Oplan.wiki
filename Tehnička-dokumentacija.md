@@ -49,6 +49,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ![DA4](http://i.imgur.com/nJs5YnI.png)
 ### Dodavanje korisnika
 ![DA5](http://i.imgur.com/MGfIDeA.png)
+### Spremanje u bazu
+![DA6](http://i.imgur.com/GwVw6fN.png)
 
 ## 4. Dijagrami slijeda
 ### Dodavanje korisnika
