@@ -1,1 +1,8 @@
-fgfsdf
+* [Projektni zadatak]
+* [Metodika razvoja]
+* [Projektni tim]
+* [Korišteni alati]
+* [Vremenski tijek]
+  * [Popis aktivnosti]
+  * [Gantogram]
+* [Troškovi projekta]
