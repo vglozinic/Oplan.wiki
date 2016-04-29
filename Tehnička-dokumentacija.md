@@ -38,18 +38,15 @@ U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 **Opis dijagrama use-case**
 
 Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički postavljenih postrojbi po karti. 
-
 ## 3. Dijagrami aktivnosti
 
 ## 4. Dijagrami slijeda
 
 ## 5. Dijagram klasa
 ![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)
-
 ## 6. ERA dijagram
 ![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)
-
 ## 7. Skica
 ![Skica](https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5)
-
 ## 8. Prototip
+<a href="https://www.youtube.com/watch?v=V6CqawfEe3o&feature=youtu.be" target="_blank">Poveznica na video prototipa</a>
