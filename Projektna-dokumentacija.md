@@ -26,11 +26,9 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 ## 3. Projektni tim
 | Član        | Uloga           | Opis rada  |
 | ------------- |-------------| -----|
-| Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja
-Pokretanje animacije napada
- |
-| Vedran Gložinić | Član razvojnog tima               |   $12 |
-| Gabriel Ilić    | Član razvojnog tima               |    $1 |
+| Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja, pokretanje animacije napada |
+| Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, kreiranje nove divizije     |
+| Gabriel Ilić    | Član razvojnog tima               | Kreiranje novog plana, učitavanje postojećeg plana, spremanje u bazu |
 
 ## 4. Korišteni alati
 U ovom projektnom zadatku cilj je prepoznat
