@@ -45,6 +45,8 @@ Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te �
 ## 5. Vremenski tijek
 Svaki projekt treba se vremenski dizajnirati kako se ne bi odužio i kako bi sxe isporučio na vrijeme. Na prikazanom gantogramu vide se aktivnosti koje će se izvoditi tijekom rada ovog tima. Pošto je ovaj projekt rađen vodopadnom metodom razvoja, jedna aktivnost će se odviti neposretno prije druge, no moguće je da će doći do preklapanja u nekim dijelovima. To se događa zato jer jedan dio posla koji je preduvjet za slijedeći može odmah početi, te ne treba čekati nešto što se još odvija. Na taj način se smanjuje vrijeme rada i raspodjeljuju se resursi.
 
+### Popis aktivnosti
+
 ![Aktivnosti](http://i.imgur.com/xThj6yK.png)
 
 Ovaj projekt se odvija u tri faze. One su vremenski raspoređene kroz 64 dana (Petak 25.3.2016. do Srijeda 22.6.2016.) te to uz vikende otprilike iznosi 90 dana. To znači da se približno radi tri mjeseca, svaki dan od 8:00 do 17:00 sa jednim satom pauze. Za svaku aktivnost na slici je prikazano vrijeme u danima, početak aktivnosti, kraj aktivnosti, aktivnosti koje se moraju završiti prije promatrane aktivnosti te prosječna cijena za tu aktivnost. Treba napomenuti da u ovo vrijeme ne rade svi na projektu, te će broj radnih sati biti manji. To će biti detaljnije objašnjeno i prikazano u nastavku.
@@ -55,12 +57,16 @@ Druga faza obuhvaća samo modeliranje projekta. Promišljanje o zadatku nije dov
 
 Zadnja tj. treća faza sama je implementacija samog rješenja. Ona govori za sebe, u njoj se kodira i sastavlja aplikacija. Prije početka izrade modula potrebno je napisati važne algoritme i pseudokodove. Na implementaciji funkcionalnosti radi cijeli tim, te je ovo najduži i najzahtjevniji posao. Aplikacija po završetku izrade modula mora biti spojena, detaljno testirana i očišćena od bugova. Za to se daju dodatna dva tjedna kako bi se grubi moduli ispolirali do potpune funkcionalnosti. Kraj ove faze i projekta samoga označava završetak dokumentacije, zadnji sastanak tima i konačna isporuka. 
 
-
-### Popis aktivnosti
-U ovom projektnom zadatku cilj je prepoznat
-
 ### Gantogram
-U ovom projektnom zadatku cilj je prepoznat
+![Gantogram](http://i.imgur.com/cq4wwB2.png)
+
+Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme. Najduža stalna aktivnost je implementacija samih funkcionalnosti koja u komadu traje dva poslovna tjedna.
 
 ## 6. Troškovi projekta
-U ovom projektnom zadatku cilj je prepoznat
+![Sati rada](http://i.imgur.com/vD0Ml5l.png)
+
+Ovdje su prikazani resursci, njihovo početno i završno vrijeme, te sati rada koji su im zadani. Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu rada, te za njih nije uključena amortizacija i troškovi koje stvaraju. Sati koji su uloženi nisu jednaki za svakog člana tima zato jer su svakom članu date određene aktivnosti koje treba obaviti. Ove vrijednosti su približni pokazatelj koliko će sati svaki član tima uložiti na rad. Postoji mogućnost da će neki članovi tima u određenom razdoblju zbog nepredviđenih okolnosti biti spriječeni, pa će ostali morati preuzeti taj dio posla. Svi članovi tima isto tako ne rade uvijek skupa jer se neki poslovi preklapaju, pa i to utječe na odstupanje procijenjenog rada. Kao što znamo, stvarne vrijednosti se nikada ne mogu potpuno točno predvidjeti, no ovo je dovoljno blizu kako bi se mogao izraditi račun troškova. Najveći dio troškova se odnosi na izradu samog rješenja, tj. implementaciju aplikacije. Troškovi vezani za modeliranje i planiranje projekta su uglavnom ujednačeni.
+
+Službeno vrijeme projekta su 64 radna dana. Ako u to vrijeme uključimo vikende to će iznositi približno 90 dana, tj. tri mjeseca. Satnica svakog radnika je 50,40 HRK, a zbrojeni sati u tih 90 dana iznose za sve članove tima 1056 sati. Podijelimo li taj broj s brojem djelatnika, dobit ćemo da član tima u mjesecu radi otprilike 118 sati. To je niže od norme koja iznosi 176 sati po mjesecu, no pretpostavka je da se ne radi puno radno vrijeme na samo ovom projektu.
+
+Pomnožimo li broj sati sa satnicom dobit ćemo iznos od 53,222.40 HRK, te je to iznos koji naručioc mora platiti za ovaj projekt pri isporuci. Za tri mjeseca rada, svaki član tima ostvaruje neto zaradu od 5913,60 HRK po mjesecu. Uzeći u obzir stopu prireza za Varaždinsku županiju te poreze koji su na snazi datuma 28.4.2016. ispada da će neto zarada za svakog člana tima mjesečno iznositi 4449,60 HRK, te ovo ne uračunava doprinose (izvor: www.rrif.hr). S obzirom da se prosječne plaće kreću između 8500.00 HRK i 9000.00 HRK (izvor: www.dzs.hr)  ovo je prihvatljiva cijena za manju količinu rada i stupanj iskustva koji članovi tima posjeduju.
