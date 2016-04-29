@@ -47,6 +47,8 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ![DA3](http://i.imgur.com/51TsyO3.png)
 
 ## 4. Dijagrami slijeda
+### Dodavanje korisnika u bazu
+![DS1](http://i.imgur.com/FCsLZVE.png)
 
 ## 5. Dijagram klasa
 ![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)
