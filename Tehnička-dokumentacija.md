@@ -39,6 +39,10 @@ U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 
 Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički postavljenih postrojbi po karti. 
 ## 3. Dijagrami aktivnosti
+### Kreiranje novog plana
+![DA1]("http://imgur.com/MlBtgs9")
+### Pokretanje animacije
+![DA2]("http://i.imgur.com/aiZB6jm.png")
 
 ## 4. Dijagrami slijeda
 
