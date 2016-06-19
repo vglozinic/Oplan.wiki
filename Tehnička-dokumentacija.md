@@ -64,7 +64,3 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 <a href="http://i.imgur.com/8CNiPiD.jpg">![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)</a>
 ## 6. ERA dijagram (Vedran Gložinić, Gabriel Ilić)
 <a href="http://i.imgur.com/R53Qh6o.jpg">![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)</a>
-## 7. Skica (Gabriel Ilić)
-<a href="https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5">![Skica](https://scontent-vie1-1.xx.fbcdn.net/hphotos-xla1/v/t35.0-12/13113354_1072033042817977_111209610_o.jpg?oh=7cc3d4907619daf7e5486b56320986b1&oe=57266EF5)</a>
-## 8. Prototip (Marta Fiorencis)
-<a href="https://www.youtube.com/watch?v=V6CqawfEe3o&feature=youtu.be" target="_blank">Poveznica na video prototipa</a>
