@@ -63,4 +63,4 @@ Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4
 ## 5. Dijagram klasa (Marta Fiorencis, Gabriel Ilić)
 <a href="http://i.imgur.com/8CNiPiD.jpg">![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)</a>
 ## 6. ERA dijagram (Vedran Gložinić, Gabriel Ilić)
-<a href="http://i.imgur.com/R53Qh6o.jpg">![ERA dijagram](http://i.imgur.com/R53Qh6o.jpg)</a>
+<a href=http://i.imgur.com/eIK7ZTO.png">![ERA dijagram](http://i.imgur.com/eIK7ZTO.png)</a>
