@@ -4,8 +4,6 @@
 * [Dijagrami slijeda](#4-dijagrami-slijeda)
 * [Dijagram klasa](#5-dijagram-klasa)
 * [ERA dijagram](#6-ERA-dijagram)
-* [Skica](#7-skica)
-* [Prototip](#8-prototip)
 
 ## 1. Korisnički zahtjevi (Vedran Gložinić)
 Kako bismo što bolje simulirali naručioca odlučili smo na virtualoj ponudi za posao izdvojiti funkcionalnosti te sastaviti samo objašnjenje naručioca za zadani projekt.
