@@ -26,11 +26,11 @@ Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nij
 ## 3. Projektni tim (Gabriel Ilić)
 | **Član**        | **Uloga**           | **Opis rada**  |
 | ------------- |-------------| -----|
-| Marta Fiorencis | Voditeljica i član razvojnog tima | Prikaz izvještaja, pokretanje animacije napada |
-| Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, kreiranje nove divizije     |
-| Gabriel Ilić    | Član razvojnog tima               | Kreiranje novog plana, učitavanje postojećeg plana, spremanje u bazu |
+| Marta Fiorencis | Voditeljica i član razvojnog tima | Simulacija i animacija, Kreiranje novog plana |
+| Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, Učitavanje plana, Prikaz izvještaja |
+| Gabriel Ilić    | Član razvojnog tima               | Rad s postrojbama, Spremanje plana |
 
-Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije te testirati i debugirati aplikaciju kada je završena. Član razvojnog tima Gabrijel Ilić će izraditi forme po naloženju dizajna kolege Gložinića, te će spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
+Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije, rad s korisnicima i učitavanje plana. Član razvojnog tima Gabrijel Ilić će izraditi forme aplikacije, implementiorati rad s postrojbama te spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
 
 ## 4. Korišteni alati (Marta Fiorencis)
 | **Ime alata**        | **Opis**           | 
