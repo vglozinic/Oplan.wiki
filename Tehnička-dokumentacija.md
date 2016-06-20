@@ -26,12 +26,12 @@ MORH
 U virutalnom opisu projekta otkrili smo sedam funkcionalnosti:
 
 * **Prikaz izvještaja** – potrebno je prikazati izvještaje o planu napada koji će se odnositi na sam plan ili na podatke koji budu dodatno dostavljeni od klijenta
-* **Simulacija i animacija napada** – isplanirani plan potrebno je moći pokrenuti tako da se postrojbe miču po zadanim rutama te se grafički prikazuje njihovo napredovanje
+* **Simulacija i animacija** – isplanirani plan potrebno je moći pokrenuti tako da se postrojbe miču po zadanim rutama te se grafički prikazuje njihovo napredovanje
 * **Rad s korisnicima** – otkrivene su dvije vrste korisnika, od kojih je jedna obični korisnici tj. djelatnici, analitičari, a druga je administrator koji daje pristup zaposlenicima
 * **Rad s postrojbama** – administrator bi u aplikaciju trebao moći napraviti novu postrojbu koja će se moći odabrati u planiranju
 * **Kreiranje novog plana** – glavna mogućnost aplikacije koja uključuje stvaranje novog plana napada i planiranje puteva postrojbi na strateškoj karti
-* **Učitavanje postojećeg plana** – svaki spremljeni plan mora biti dostupan za učitavanje
-* **Spremanje plana u bazu podataka** -  svaki planirani plan mora se moći spremiti 
+* **Učitavanje plana** – svaki spremljeni plan mora biti dostupan za učitavanje
+* **Spremanje plana** - svaki planirani plan mora se moći spremiti 
 
 <a href="http://i.imgur.com/KVj96pA.png">![Use Case dijagram](http://i.imgur.com/KVj96pA.png)</a>
 
