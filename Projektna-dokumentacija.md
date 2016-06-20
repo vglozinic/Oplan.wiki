@@ -60,7 +60,7 @@ Zadnja tj. treća faza sama je implementacija samog rješenja. Ona govori za seb
 ### Gantogram
 <a href="http://i.imgur.com/cq4wwB2.png">![Gantogram](http://i.imgur.com/cq4wwB2.png)</a>
 
-Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme. Najduža stalna aktivnost je implementacija samih funkcionalnosti koja u komadu traje dva poslovna tjedna.
+Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme.
 
 ## 6. Troškovi projekta (Vedran Gložinić, Gabriel Ilić)
 <a href="http://i.imgur.com/vD0Ml5l.png">![Sati rada](http://i.imgur.com/vD0Ml5l.png)</a>
