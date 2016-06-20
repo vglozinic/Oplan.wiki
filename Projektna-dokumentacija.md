@@ -36,7 +36,7 @@ Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te �
 | **Ime alata**        | **Opis**           | 
 | ----------------|-------------| 
 | Visual Paradigm | Program koji služi za modeliranje dijagrama korištenih u samom osmišljavanju i izradi projekta. | 
-| Microsoft Visual Studio | .NET Razvojni okvir (Framwork) za izradu same aplikacije pomoću programskog jezika C# i Windows Forms | 
+| Microsoft Visual Studio | .NET Razvojni okvir (Framework) za izradu same aplikacije pomoću programskog jezika C# i Windows Forms | 
 | Microsoft SQL Server    | Program za izradu i održavanje baze podataka | 
 | Microsoft Word 2016 | Alat za oblikovanje teksta | 
 | GitHub klijent i web servis | Sustav za verzioniranje koda koji služi kako bi se naš rad jednostavno i brzo uskladio bez poteškoća neispravnih verzija | 
