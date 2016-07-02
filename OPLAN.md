@@ -1,5 +1,5 @@
 ## Opis projekta
-OPLAN je aplikacija koja služi vojnim analitičarima u strateškom vojnom planiranju borbenih snaga. Namjena ove aplikacije je olakšati planiranja napada ili obrane te simulirati kretanje jedinica po bojištu. Aplikacija će također imati podršku za ispis ivješća o raznim parametrima modeliranog plana, a služit će i kao repozitorij već izvršenih planiranja. Osim toga, moći će se koristiti za vojne igre i hipotetske scenarije.
+OPLAN je aplikacija koja služi vojnim analitičarima u strateškom vojnom planiranju borbenih snaga. Namjena ove aplikacije je olakšati planiranja napada ili obrane te simulirati kretanje jedinica po bojištu. Aplikacija će također moći generirati izvještaje i prikaziti podatke o opremi za pojedine postrojbe. 
 
 ## Članovi tima
 Marta Fiorencis - 42010/13-R
