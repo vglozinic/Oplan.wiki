@@ -13,7 +13,7 @@ Kako bismo što bolje simulirali naručioca odlučili smo prikazati virtualni up
 
 **Kratak opis**:
 
-<placeholder text>
+placeholder text
 
 **Rok izrade**:  11. 7. 2016.
 
@@ -35,7 +35,7 @@ U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
 
 **Opis dijagrama use-case**
 
-<placeholder text>
+placeholder text
 
 ## 3. Dijagrami
 ### Prijava (Vedran Gložinić)
