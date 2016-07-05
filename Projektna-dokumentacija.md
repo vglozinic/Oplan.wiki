@@ -92,11 +92,7 @@ tjedna kako bi se grubi moduli ispolirali do potpune funkcionalnosti. Kraj ove f
 ### Gantogram
 <a href="http://i.imgur.com/cq4wwB2.png">![Gantogram](http://i.imgur.com/cq4wwB2.png)</a>
 
-Ovaj dijagram predstavlja svaku aktivnost stavljenu u vremenski okvir te prikazanu na grafički način. U njoj se vide faze projekta, aktivnosti u fazama i resursi dodijeljeni fazama. Kao i u 
-
-svakom poslu, postoje aktivnosti koje se ne mogu napraviti bez da se prije ne završe neke druge. Tako se npr. generiranje skripte ne može napraviti učinkovito ako nemamo funkcionalni i 
-
-zadovoljavajući ERA model. Ovaj proces označen je strelicama koje pokazuju na aktivnosti, a tamnije osjenčana polja su vikendi koje ne ubrajamo u poslovno vrijeme.
+Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okvir u grafičkom obliku. U njemu se vide faze projekta, aktivnosti po fazama i resursi dodijeljeni svakoj aktivnosti. Postoje aktivnosti koje se ne mogu napraviti bez da završe neke druge prije toga. Npr. Izrada baze podataka ne može započeti ukoliko nemamo odgovarajući ERA model. Svaki pravokutnik označuje jednu aktivnost sa vremenskim razmakom od počeka do završetka, a tamnije osjenčana polja su vikendi koje ne ubrajamo u uobičajno poslovno vrijeme.
 
 ## 6. SCRUM metodika
 
