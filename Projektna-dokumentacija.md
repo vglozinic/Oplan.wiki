@@ -45,11 +45,7 @@ Projektni tim sastoji se od tri člana. Svaki član ima svoj dio posla, zadatke 
 | Microsoft Project 2016 | Alat koji služi za dizajniranje vremenskog i planskog dijela projekta te pomaže uskladiti zadatke i troškove | 
 
 ## 5. Vremenski tijek
-Svaki projekt treba se vremenski dizajnirati kako se ne bi odužio i kako bi sxe isporučio na vrijeme. Na prikazanom gantogramu vide se aktivnosti koje će se izvoditi tijekom rada ovog tima. 
-
-Pošto je ovaj projekt rađen vodopadnom metodom razvoja, jedna aktivnost će se odviti neposretno prije druge, no moguće je da će doći do preklapanja u nekim dijelovima. To se događa zato jer 
-
-jedan dio posla koji je preduvjet za slijedeći može odmah početi, te ne treba čekati nešto što se još odvija. Na taj način se smanjuje vrijeme rada i raspodjeljuju se resursi.
+Projekt bi se u pravilu trebao vremenski projektirati kako bi se zadovoljili svi rokovi i dostavio na datum isporuke. Na prikazanom gantogramu vide se aktivnosti koje su se izvodile tijekom rada na ovom projektu. Budući da je projekt rađen vodopadnom metodikom razvoja, jedna aktivnost će se odviti neposredno prije druge, no to ne isključuje istovremeni rad članova tima. To je pogotovo istinito u SCRUM dijelu implementiranja funkcionalnosti gdje svaki član tima kodira svoj dio posla. Sve aktivnosti imaju označene aktivnosti koje se moraju dogoditi kako bi ona dogodila. Na ovaj način se pokušava smanjiti vrijeme rada, bolje organizirati izradu projekta i raspodjelu resursa.
 
 ### Popis aktivnosti
 
