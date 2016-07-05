@@ -25,7 +25,7 @@ Zbog veličine tima nije moguće odabrati projektnog menadžera te smo bili pris
 
 <a href="http://i.imgur.com/POZfkt4.png">![Vodopad](http://i.imgur.com/POZfkt4.png)</a>
 
-## 3. Projektni tim (Gabriel Ilić)
+## 3. Projektni tim
 | **Član**        | **Uloga**           | **Opis rada**  |
 | ------------- |-------------| -----|
 | Marta Fiorencis | Voditeljica i član razvojnog tima | Rad s planovima, Simulacija i animacija |
@@ -34,7 +34,7 @@ Zbog veličine tima nije moguće odabrati projektnog menadžera te smo bili pris
 
 Projektni tim sastoji se od tri člana. Svaki član ima svoj dio posla, zadatke i odgovornosti za određene funkcionalnosti. Marta Fiorencis napravit će implementaciju grafičkog prikaza karte koji zapravo određuje operativni plan. Osim toga, zadužena je za spremanje, mijenjanje i brisanje plana, kao i za kretanje postrojba po karti. Vedran Gložinić implementirat će rad s korisnicima i rad s arsenalom. To uključuje prikaz, izmjenu, brisanje i dodavanje novih stavki u ove elemente, a osim toga bit će napravljen izvještaj dnevnika rada za korisnike. Gabriel Ilić će implementirati rad s opremom i rad s postrojbama. Kao i prije, funkcionalnosti trebaju obuhvaćati prikaz, promjenu, brisanje i dodavanje stavki. Izvještaj koji će se generirati u ovim funkcionalnosti je izvještaj opreme po postrojbama. Svaki član tima radi svoje forme te je odgovoran za svoj dio koda.
 
-## 4. Korišteni alati (Marta Fiorencis)
+## 4. Korišteni alati
 | **Ime alata**        | **Opis**           | 
 | ---------------- |-------------| 
 | Visual Paradigm | Program koji služi za modeliranje dijagrama korištenih u samom osmišljavanju i izradi projekta. | 
