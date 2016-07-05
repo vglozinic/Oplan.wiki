@@ -32,11 +32,7 @@ Zbog veličine tima nije moguće odabrati projektnog menadžera te smo bili pris
 | Vedran Gložinić | Član razvojnog tima               | Rad s korisnicima, Rad s arsenalom |
 | Gabriel Ilić    | Član razvojnog tima               | Rad s postrojbama, Rad s opremom |
 
-Projektni tim sastoji se od tri člana. Marta Fiorencis voditeljica je tima te će imati glavnu ulogu u implementaciji grafičkog prikaza karte te simulacije tj. kretanja objekata na karti. Član 
-
-razvojnog tima Vedran Gložinić implementirati će izvješća za analize simulacije, rad s korisnicima i učitavanje plana. Član razvojnog tima Gabrijel Ilić će izraditi forme aplikacije, 
-
-implementiorati rad s postrojbama te spojiti bazu podataka sa aplikacijom. Ove uloge su okvirne u općenitom smislu riječio, te će si kao i u pravim timovima članovi pomagati jedni drugima. 
+Projektni tim sastoji se od tri člana. Svaki član ima svoj dio posla, zadatke i odgovornosti za određene funkcionalnosti. Marta Fiorencis napravit će implementaciju grafičkog prikaza karte koji zapravo određuje operativni plan. Osim toga, zadužena je za spremanje, mijenjanje i brisanje plana, kao i za kretanje postrojba po karti. Vedran Gložinić implementirat će rad s korisnicima i rad s arsenalom. To uključuje prikaz, izmjenu, brisanje i dodavanje novih stavki u ove elemente, a osim toga bit će napravljen izvještaj dnevnika rada za korisnike. Gabriel Ilić će implementirati rad s opremom i rad s postrojbama. Kao i prije, funkcionalnosti trebaju obuhvaćati prikaz, promjenu, brisanje i dodavanje stavki. Izvještaj koji će se generirati u ovim funkcionalnosti je izvještaj opreme po postrojbama. Svaki član tima radi svoje forme te je odgovoran za svoj dio koda.
 
 ## 4. Korišteni alati (Marta Fiorencis)
 | **Ime alata**        | **Opis**           | 
