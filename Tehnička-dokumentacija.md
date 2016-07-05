@@ -35,7 +35,7 @@ U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
 
 **Opis dijagrama use-case**
 
-placeholder text
+Korisnik se treba prijaviti kako bi koristio aplikaciju te ostale opcije neće biti dostupne ako prijava nije valjana. Svaki korisnik može raditi osnovne operacije pregleda, dodavanja, izmjene i brisanja nad opremom i arsenalom. Osim toga, korisnik može stvoriti novi operacijski plan i na njemu planirati akciju sa postrojbama postavljenim na kartu. Svaki plan korisnik može spremiti, učitati te mijenjati isplanirani plan akcije. Na planu je moguće pokrenuti simulaciju i animaciju ukoliko to korisnik želi, a za rezultate simulacije može se generirati izvještaj. Administrator uz navedene opcije može dodavati, mijenjati i brisati postrojbe koje se koriste u planovima te kojima se dodjeljuje oprema. Administracija korisnika također spada u ovu ulogu i nedostupna je običnim korisnicima. Za popis opreme i dnevnik rada korisnika moguće je generirati izvještaj ukoliko situacija to zahtjeva. 
 
 ## 3. Dijagrami
 ### Prijava (Vedran Gložinić)
