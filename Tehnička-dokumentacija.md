@@ -1,6 +1,6 @@
 * [Korisnički zahtjevi](#1-korisnicki-zahtjevi)
 * [Use-case dijagram](#2-use-case-dijagram)
-* [Dijagrami aktivnosti](#3-dijagrami-aktivnosti)
+* [Dijagrami aktivnosti](#3-dijagrami)
 * [Dijagram klasa](#4-dijagram-klasa)
 * [ERA dijagram](#5-ERA-dijagram)
 
