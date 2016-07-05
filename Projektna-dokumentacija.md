@@ -22,6 +22,7 @@ Za svrhe ovog projekta odabrali smo aplikaciju koja je prilagođena akademskom o
 Zadatak je bio napraviti aplikaciju koja bi vojnim analitičarima i strateškim stručnjacima pomogla u planiranju i pregledu vojnih akcija na stvarnim ili izmišljenim bojištima. Glavne funkcionalnosti aplikacije omogućavale bi korisnicima da proučavaju kako se postrojbe ponašaju u pojednostavljenom simuliranom okruženju. Prikaz ovih funkcionalnosti bio bi na interaktivnoj karti, a važno je napomenuti da ova aplikacija ne prikazuje stvarno stanje te prikazuje simulirano bojište koje korisnici mogu napraviti i promatrati.
 
 Zbog veličine tima nije moguće odabrati projektnog menadžera te smo bili prisiljeni staviti sve članove u razvojni tim (Development Team). To znači da će članovi raditi svoje zadatke i pokušati komunicirati s ostalim članovima kako bi se funckcionalnosti odradile kako treba. Za ovaj projekt u dugoročnom obliku odabrali smo vodopadnu metodiku razvoja (Waterfall Development Process), a sam proces kodiranja bit će rađen agilnim pristupom poznatom kao SCRUM metodika. O samim detaljima SCRUM procesa za svaku funkcionalnosti biti će riječi u kasnijem poglavlju.
+
 <a href="http://i.imgur.com/POZfkt4.png">![Vodopad](http://i.imgur.com/POZfkt4.png)</a>
 
 ## 3. Projektni tim (Gabriel Ilić)
