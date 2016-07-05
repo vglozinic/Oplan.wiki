@@ -13,19 +13,7 @@ Kako bismo što bolje simulirali naručioca odlučili smo prikazati virtualni up
 
 **Kratak opis**:
 
-Aplikacija koju trebate izraditi treba omogućiti analitičarima i strategijskim stručnjacima unutar našeg ministarstva lakši i jednostavniji simulacijski pristup planiranju projekata. Naš posao 
-
-vrti se oko tzv. planova napada koji su dokumenti uobičajno prikazani na strateškoj karti te prikazuju postrojbe, njihove tipove, vrste i pripadnost. Aplikacija treba biti u mogućnosti 
-
-stvarati i prikazivati planove napada. Oni se trebaju moći snimiti i mijenjati ukoliko je to potrebno. Na svakom prikazu plana napada mogu se postavljati markeri i postrojbama pridružiti isti. 
-
-Detaljnije o ovome ćemo vam naznačiti u točnim specifikacijama planova napada. Svaki plan treba animirano prikazati putanju kretanja te se treba moći ispisati izvještaj tog kretanja tj. tog 
-
-plana napada. Podatci izvještaja također će biti dostavljeni u točnim specifikacijama izvještaja. Zbog toga što je naša aplikacija namjenjena za djelatnike vojnog kadra Republike Hrvatske 
-
-treba biti zaštićena identifikacijskim podacima, koje će za djelatnike dodavati administrator. On također treba biti u mogućnosti mijenjati podatke o postrojbama ukoliko se promijeni struktura 
-
-samih postrojbi kako bi se radilo s ažurnim podacima.
+<placeholder text>
 
 **Rok izrade**:  11. 7. 2016.
 
@@ -47,15 +35,7 @@ U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
 
 **Opis dijagrama use-case**
 
-Prema funkcionalnostima napravljen je use-case dijagram i prikazan je na slici 4. Korisnik koji može biti administrator ili obični korisnik tj. djelatnik prvo se u aplikaciju mora prijaviti. 
-
-Administratoru su omogućene opcije rad s korisnicima i stvaranje nove divizije.  Obje opcije ne mogu se obaviti prije nego što se korisnik prijavi. Običan korisnik nakon prijave može birati 
-
-spremljeni plan napada te ga prikazati u aplikaciji. On isto tako može učitati postojeći plan ili napraviti novi koji će popuniti sa potrebnim podacima. Njemu se u oba slučaja otvara plan 
-
-napada koji može spremiti u bilo kojem trenutku. Po završetku planiranja za prikazani plan može se ispisati izvještaj i pokrenuti animacija napada koja grafički prikazuje kretanje korisnički 
-
-postavljenih postrojbi po karti. 
+<placeholder text>
 
 ## 3. Dijagrami
 ### Prijava (Vedran Gložinić)
@@ -79,4 +59,4 @@ postavljenih postrojbi po karti.
 <a href="http://i.imgur.com/8CNiPiD.jpg">![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)</a>
 
 ## 5. ERA dijagram
-<a href="http://i.imgur.com/zijI2uH.png">![ERA dijagram](hhttp://i.imgur.com/zijI2uH.png)</a>
+<a href="http://i.imgur.com/zijI2uH.png">![ERA dijagram](http://i.imgur.com/zijI2uH.png)</a>
