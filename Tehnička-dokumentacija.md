@@ -22,14 +22,14 @@ MORH
 ## 2. Use-case dijagram
 U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
 
-* **Prijava** – 
-* **Rad s arsenalom** – 
-* **Rad s opremom** – 
-* **Rad s planovima** – 
-* **Simulacija i animacija** – 
-* **Rad s postrojbama** – 
-* **Rad s korisnicima** - 
-* **Prikaz izvještaja** - 
+* **Prijava** – korisnik se mora prijaviti koristeći identificirajuće podatke kako bi mogao krenuti u rad s aplikacijom
+* **Rad s arsenalom** – omogućuje prikaz arsenala po postrojbi ili opremi, omogućuje dodjelu opreme postrojbi te izmjenu i uklanjanje opreme iz arsenala
+* **Rad s opremom** – omogućuje prikaz, dodavanje, izmjenu i brisanje opreme koja može biti dodjeljena nekoj od postrojba
+* **Rad s planovima** – uključuje prikaz operacijskog plana na karti, spremanje plana, učitavanje postojećeg plana i postavljanje postrojba na kartu
+* **Simulacija i animacija** – uključuje animaciju koja prikazuje kretanje postrojbi po njihovim putanjama te zapisuje njihovo konačno stanje na odredištu
+* **Rad s postrojbama** – prikazuje sve postrojbe u obliku naziva vrste i tipa, moguće dodavanje, mijenjanje i brisanje postrojbe
+* **Rad s korisnicima** - prikazuje sve trenutne korisnike i njihovu korisničku ulogu, moguće dodavanje, izmjena i brisanje korisnika
+* **Prikaz izvještaja** - može biti generiran za dnevnik rada pojednog korisnika, popis opreme odabrane postrojbe i konačno stanje postrojbi pri završetku animacije
 
 <a href="http://i.imgur.com/oKmH8dY.png">![Use Case dijagram](http://i.imgur.com/oKmH8dY.png)</a>
 
