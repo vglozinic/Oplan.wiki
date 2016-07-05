@@ -10,21 +10,11 @@
 * [Troškovi projekta](#8-troskovi-projekta)
 
 ## 1. Ukratko o zadatku 
-U ovom projektnom zadatku cilj je prepoznati i ostvariti faze razvoja programskog rješenja na stvarnom primjeru. Ova projektna dokumentacija sadržat će sve informacije vezane uz metode, 
+U ovom projektnom zadatku cilj je prepoznati i primjeniti metode i metodike razvoja programskog inžinjerstva na stvarnom primjeru. Programsko rješenje i projektna dokumentacija sadržavat će sve informacije vezane uz tehnike i postupke vezane uz razvoj projekta na kolegiju „Programsko Inžinjerstvo“. Naš zadatak bio je proučiti inžinjersku metodologiju te prema njoj osmisliti i razviti aplikaciju koja će simulirati isporučeno programsko rješenje za virtualnog kupca. Svaki korak našeg razvoja bit će detaljno i pravilno dokumentiram te potkrijepljen korisničkim pričama, dijagramima, izračunima i dokumentacijom. 
 
-tehnike i postupke vezane uz razvoj sustava na kolegiju „Programsko Inžinjerstvo“. Naš zadatak bio je razviti aplikaciju koja će simulirati isporučeno rješenje pravog kupca. To znači da svaki 
+Tema našeg programskog rješenja bila je izrada aplikacije koja bi pojednostavljenim postrojbama simulirala kretanje postrojbi po bojnom polju i analizirala parametre tih postrojbi. Sporedna funkcija koja je osmišljena u sebi sadrži dodjelu opreme pojedinoj postrojbi i izvještaje za podatke koji su od interesa u našoj aplikaciji. Više o samim detaljima proizvoda biti će riječi kasnije.
 
-korak naše izrade moramo detaljno i pravilno dokumentirati kako bi razvojni inžinjeri te korisnici naše aplikacije mogli detaljno saznati postupak izrade.  
-
-Cilj našeg projekta je izraditi aplikaciju koja bi uz simulirano kretanje jedinica na bojnom polju omogućavala stvaranje jedinstvenog plana napada te analizirala uspjeh, neuspjeh te rute 
-
-napadnog područja. Više o samim ciljevima projekta biti će riječi kasnije.
-
-Za svrhu projekta podijelili smo uloge u timu. Naš tim se sastoji od tri člana, te svaki ima zadatak i rok za završetak istog. Osim toga, napravili smo projektni plan koji se sastoji od 
-
-trošaka projekta, vremenskog plana projekta, plana podjele rada te približnog izračuna potreba resursa. Projekt smo izradili pomoću modernih alata koji uključuju Microsoft Office paket, Visual 
-
-Studio tj. .NET framework te ostalim alatima potrebnim za izradu ovog projekta.
+Za svrhu projekta striktno smo podijelili uloge i odgovornosti u timu. Tim se sastoji od tri člana, a svaki ima zadatak koji mora biti gotov do zadanog roka. U sklopu projekta napravljen je projektni plan koji se sastoji od trošaka, vremenskog plana, ponude, opisa metodike i podjele rada među timovima. To je napravljeno kako bi se smanjilo vrijeme i utorašk resursa te se ostavilo više vremena za rješavanje potencijalnih problema koji bi mogli nastati tokom razvoja. Aplikacija je izrađena pomoću suvremenih alata poput Microsoft Office paketa i Visual Studia. Framework korišten u izradi je .NET Framework, a aplikacija je napravljena za operacijski sustav Windows, verzije 7, 8, 8.1 i 10.
 
 ## 2. Metodika razvoja 
 Za svrhe ovog projekta izabrali smo temu na kojoj će se temeljiti naša aplikacija. Pošto je ovo akademsko okruženje, primorani smo simulirati kupce i njihove zahtjeve. Osim same aplikacije, 
