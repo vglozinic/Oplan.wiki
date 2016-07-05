@@ -17,26 +17,11 @@ Tema našeg programskog rješenja bila je izrada aplikacije koja bi pojednostavl
 Za svrhu projekta striktno smo podijelili uloge i odgovornosti u timu. Tim se sastoji od tri člana, a svaki ima zadatak koji mora biti gotov do zadanog roka. U sklopu projekta napravljen je projektni plan koji se sastoji od trošaka, vremenskog plana, ponude, opisa metodike i podjele rada među timovima. To je napravljeno kako bi se smanjilo vrijeme i utorašk resursa te se ostavilo više vremena za rješavanje potencijalnih problema koji bi mogli nastati tokom razvoja. Aplikacija je izrađena pomoću suvremenih alata poput Microsoft Office paketa i Visual Studia. Framework korišten u izradi je .NET Framework, a aplikacija je napravljena za operacijski sustav Windows, verzije 7, 8, 8.1 i 10.
 
 ## 2. Metodika razvoja 
-Za svrhe ovog projekta izabrali smo temu na kojoj će se temeljiti naša aplikacija. Pošto je ovo akademsko okruženje, primorani smo simulirati kupce i njihove zahtjeve. Osim same aplikacije, 
+Za svrhe ovog projekta odabrali smo aplikaciju koja je prilagođena akademskom okruženju, pa smo bili primorani simulirati kupca i njegove zahtjeve. Osim same aplikacije, važna je i popratna dokumentacije koja opisuje unutarnju logiku sustava koja nije vidljiva korisniku. To je važno kako bi se mogli otkriti kvarovi ukoliko se dogode, te kako bi projektanti mogli pregledati funkcionalnosti koje ih zanimaju. Informatička industrija se brzo mijenja te izrada aplikacija postaje važna za civino, ali i vojno tržište. U ovom sučaju slobodan izbor nam je dozvolio raditi aplikaciju za vojno tržište koja će prikazati naše sposobnosti i pomoći postizanju ishoda učenja. Zbog vremenskih i resursnih ograničenja ovu aplikaciju morali smo pojednostavniti pa će onda biti jednostavnija nego što bi bila da je rađena u pravom razvojnom okruženju.
 
-važna je i popratna dokumentacija. Ona opisuje unutrašnju logiku sustava koja nije vidljiva na površinskoj razini. Kako se informatička industrija mijenja, izrada aplikacija postaje sve 
+Zadatak je bio napraviti aplikaciju koja bi vojnim analitičarima i strateškim stručnjacima pomogla u planiranju i pregledu vojnih akcija na stvarnim ili izmišljenim bojištima. Glavne funkcionalnosti aplikacije omogućavale bi korisnicima da proučavaju kako se postrojbe ponašaju u pojednostavljenom simuliranom okruženju. Prikaz ovih funkcionalnosti bio bi na interaktivnoj karti, a važno je napomenuti da ova aplikacija ne prikazuje stvarno stanje te prikazuje simulirano bojište koje korisnici mogu napraviti i promatrati.
 
-važnije za civilno, a i za vojno tržište. Mi smo u ovom slučaju, pošto smo imali slobodan odabir, odabrali manje vojno tržište te odlučili za njega razviti aplikaciju.
-
-Naš zadatak bio je napraviti aplikaciju koja bi vojni analitičarima i strateškim stručnjacima pomogla u planiranju i pregledu vojnih akcija na stvarnim ili izmišljenim bojištima. 
-
-Funkcionalnosti aplikacije omogućavale bi korisnicima da proučavaju kako se određene jedinice i postrojbe ponašaju u simuliranom okruženju pomoću predefiniranih parametara. U to se uključuju 
-
-faktori poput brzine, izdržljivosti, namjene i terena na kojem se akcija odvija. Treba napomenuti da ova aplikacija ne prikazuje stvarno stanje, nego simulira bojište koje analitičari mogu 
-
-prenjeti i iskoristiti u pravoj situaciji.
-
-Kod izrade ovog projekta podijelili smo uloge. Zbog vrste tj. veličine tima nije moguće odabrati pravog vođu tima, pa smo bili prisiljeni postaviti sve članove u razvojni tim (Development 
-
-Team). To znači da će svi članovi raditi određene zadatke, no niti jedan sam član neće biti voditelj tj. samo nadgledati druge članove. Za ovaj projekt odabrali smo vodopadnu metodu razvoja 
-
-(Waterfall Development Process). 
-
+Zbog veličine tima nije moguće odabrati projektnog menadžera te smo bili prisiljeni staviti sve članove u razvojni tim (Development Team). To znači da će članovi raditi svoje zadatke i pokušati komunicirati s ostalim članovima kako bi se funckcionalnosti odradile kako treba. Za ovaj projekt u dugoročnom obliku odabrali smo vodopadnu metodiku razvoja (Waterfall Development Process), a sam proces kodiranja bit će rađen agilnim pristupom poznatom kao SCRUM metodika. O samim detaljima SCRUM procesa za svaku funkcionalnosti biti će riječi u kasnijem poglavlju.
 <a href="http://i.imgur.com/POZfkt4.png">![Vodopad](http://i.imgur.com/POZfkt4.png)</a>
 
 ## 3. Projektni tim (Gabriel Ilić)
