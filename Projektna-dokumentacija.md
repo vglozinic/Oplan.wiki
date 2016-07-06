@@ -53,6 +53,8 @@ Projekt bi se u pravilu trebao vremenski projektirati kako bi se zadovoljili svi
 
 Projekt se odvija u tri faze koje su raspoređene kroz 64 dana (25.3.2016. do 22.6.2016.) te uz vikende to vrijeme iznosi oko 90 dana. Radi se tri mjeseca svaki dan od 8:00 do 17:00 sa jednim satom pauze. Za svaku aktivnost prikazano je vrijeme u danima, početak i kraj aktivnosti, prosječna cijena i tko ihb radi. Treba napomenuti da u radno vrijeme ne rade svi te će broj radnih sati biti manji (objašnjeno u troškovima projekta).
 
+Prva faza uključuje planiranje projekta. Bez pravilnog planiranja posao bi bio neproduktivan i neorganiziran. Svaki projektni zadatak počinje sastankom tima na kojem se predlažu rješenja i ideje kako pristupiti projektu. Prije toga potrebno je pregledati korisničke zahtjeve koje treba pažljivo proučiti kako kasnije u projektu ne bi bilo problema te kako bi posao bio kvalitetno napravljen. Svaka krivo shvaćena točka mogla bi donjeti troškove i zastoje u izradi projekta. U ovoj fazi se moraju odrediti ključni zadaci i raspodjeliti po članovima. Za projekt se odabiru metode i alati, a zatim se izrađuju projektni i troškovni plan kako bi se ponuda mogla predstaviti naručitelju.
+
 ### Gantogram
 <a href="http://i.imgur.com/afAv6HK.png">![Gantogram](http://i.imgur.com/afAv6HK.png)</a>
 
