@@ -59,7 +59,7 @@ Korisnik se treba prijaviti kako bi koristio aplikaciju te ostale opcije neće b
 ### Simulacija i animacija (Marta Fiorencis)
 
 ## 4. Dijagram klasa
-<a href="http://i.imgur.com/8CNiPiD.jpg">![Dijagram klasa](http://i.imgur.com/8CNiPiD.jpg)</a>
+<a href="http://i.imgur.com/DaUU3G8.png">![Dijagram klasa](http://i.imgur.com/DaUU3G8.png)</a>
 
 ## 5. ERA dijagram
 <a href="http://i.imgur.com/zijI2uH.png">![ERA dijagram](http://i.imgur.com/zijI2uH.png)</a>
