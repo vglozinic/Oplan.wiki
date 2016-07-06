@@ -114,9 +114,9 @@ Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj s
 U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju rad s arsenalom.
 
 **Daily Sprint:**<br>
-Dan 1 – blabla<br>
-Dan 2 – blabla<br>
-Dan 3 – blabla<br>
+Dan 1 – Napravljeno filtriranje i prikaz arsenala po zadanom filteru te uspješno testirano<br>
+Dan 2 – Implementirana dodjela, izmjena dodjele te brisanje dodjele određene stavke arsenala<br>
+Dan 3 – Uspješno testiranje dodjele, izmjene i brisanja, napravljen predložak za čitač teksta<br>
 Dan 4 – blabla<br>
 Dan 5 – blabla<br>
 
