@@ -57,6 +57,8 @@ Prva faza uključuje planiranje projekta. Bez pravilnog planiranja posao bi bio 
 
 Druga faza obuhvaća modeliranje projekta. Prije implementacije, treba se promisliti o zadatku i izraditi dijagrami koji će predstavljati funkcionalnost sustava. U ovoj fazi se radi tehnička dokumentacija koja se sastoji od dijagrama slučajeva korištenja, klasa, slijeda, aktivnosti i ERA dijagrama. Nakon toga se treba ažurirati dokumentacija i odlučiti koji će podaci biti ispunjeni u bazi podataka. Na kraju se radi implementira baza podataka na udaljenom poslužitelju, radi se protorip i crta se skica grafičkog sučelja aplikacije. Ovo završava modeliranje projekta te se tim ponovno sastaje kako bi počela implementacija.
 
+Treća faza je implementacija programskog rješenja. U njoj se kodira i sastavlja aplikacija. Na početku ove faze pišu se algoritmi i pseudokodovi koji će biti korišteni u implementiranju funkcionalnosti. Svaki član tima zatim ide implementirati svoje funkcionalnosti čija izrada traje otprilike tjedan dana i radi se pomoću SCRUM razvoja. Najčešći način je izrada formi pa zatim kodiranje poslovne logike, no to će biti detaljnije objašnjeno u poglavlju SCRUM. Po završetku izrade funkcionalnosti se moraju spojiti te aplikacija mora biti detaljno testirana i bez bugova. Kraj izrade projekta završava sastankom tima i konačnom isporukom.
+
 ### Gantogram
 <a href="http://i.imgur.com/afAv6HK.png">![Gantogram](http://i.imgur.com/afAv6HK.png)</a>
 
