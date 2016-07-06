@@ -74,7 +74,8 @@ Release Backlog je početni element SCRUM iteracije. On sadrži prioritet i vrij
 
 Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kraju se treba napraviti Sprint Review koji opisuje aplikaciju napravljenu u prethodnom Sprintu. Završetak Sprinta označuje se sa izdanjem koje sadrži sve korisničke priče zadane za taj dio vremena. 
 
-<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Scrum_process.svg/2000px-Scrum_process.svg.png">![Gantogram](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Scrum_process.svg/2000px-Scrum_process.svg.png)</a>
+<a href="http://i.imgur.com/OLdNue2.png">![SCRUM](http://i.imgur.com/OLdNue2.png)</a>
+(Izvor: https://en.wikipedia.org/wiki/Scrum_(software_development))
 
 
 
