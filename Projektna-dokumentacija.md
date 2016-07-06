@@ -74,6 +74,8 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 
 ## 7. Ponuda
 
+<a href="http://i.imgur.com/VmfWzJY.png">![Ponuda](http://i.imgur.com/VmfWzJY.png)</a>
+
 ## 8. Troškovi projekta 
 
 **Ljudski resursi**: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
