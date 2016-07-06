@@ -86,16 +86,16 @@ Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kr
 **PRODUCT BACKLOG**<br>
 Ovdje su prikazane korisničke priče za funkcionalnosti rad s korisnicima i rad s arsenalom.
 
-KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (Xh)<br>
-KP2: Želimo biti u mogućnosti dodati običnog korisnika ili administratora. (Xh)<br>
-KP3: Korisnik se treba moći izmjeniti, no ne smije zaključati aplikaciju. (Xh)<br>
-KP4: Treba moći obrisati korisnika i njegov izvještaj ako on postoji. (Xh)<br>
-KP5: Za svakog korisnika treba biti moguće prikazati njegov dnevnik rada. (Xh)<br>
-KP6: Arsenal se treba moći prikazati i filtrirati po opremi ili po postrojbama. (Xh)<br>
-KP7: Treba biti moguće dodijeliti opremu odabranoj postrojbi. (Xh)<br>
-KP8: Svakoj postrojbi mora se moći promijeniti zamijeniti odabrana oprema. (Xh)<br>
-KP9: Postrojbi se mora moći izbrisati dodjele opreme ako se ona ukine. (Xh)<br>
-KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (Xh)<br>
+KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (8h)<br>
+KP2: Želimo biti u mogućnosti dodati običnog korisnika ili administratora. (4h)<br>
+KP3: Korisnik se treba moći izmjeniti, no ne smije zaključati aplikaciju. (4h)<br>
+KP4: Treba moći obrisati korisnika i njegov izvještaj ako on postoji. (4h)<br>
+KP5: Za svakog korisnika treba biti moguće prikazati njegov dnevnik rada. (8h)<br>
+KP6: Arsenal se treba moći prikazati i filtrirati po opremi ili po postrojbama. (8h)<br>
+KP7: Treba biti moguće dodijeliti opremu odabranoj postrojbi. (8h)<br>
+KP8: Svakoj postrojbi mora se moći promijeniti zamijeniti odabrana oprema. (4h)<br>
+KP9: Postrojbi se mora moći izbrisati dodjele opreme ako se ona ukine. (4h)<br>
+KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (8h)<br>
 
 **SPRINT 1 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 1-5 te implementiraju rad s korisnicima.
@@ -108,7 +108,7 @@ Dan 4 – blabla<br>
 Dan 5 – blabla<br>
 
 **Sprint Review:**<br>
-blabla
+U ovom sprintu završena je funkcionalnost rad s korisnicima. Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj se može generirati za onog korisnika koji ima promjene u dnevniku rada. Korisnici se mogu pregledavati, mijenjati, dodavati i brisati te se mijenjanje ne može napraviti za trenutno prijavljenog korisnika. 
  
 **SPRINT 2 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju rad s arsenalom.
