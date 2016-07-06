@@ -49,7 +49,7 @@ Projekt bi se u pravilu trebao vremenski projektirati kako bi se zadovoljili svi
 
 ### Popis aktivnosti
 
-<a href="http://i.imgur.com/xThj6yK.png">![Aktivnosti](http://i.imgur.com/xThj6yK.png)</a>
+<a href="http://i.imgur.com/hPw5jeG.png">![Aktivnosti](http://i.imgur.com/hPw5jeG.png)</a>
 
 Ovaj projekt se odvija u tri faze. One su vremenski raspoređene kroz 64 dana (Petak 25.3.2016. do Srijeda 22.6.2016.) te to uz vikende otprilike iznosi 90 dana. To znači da se približno radi 
 
