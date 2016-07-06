@@ -107,6 +107,7 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 ## 8. Troškovi projekta 
 
 **Ljudski resursi**: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
+
 **Materijalni resursi**: Računalo 1 (PC), Računalo 2 (Laptop), Računalo 3 (PC), Računalo 4 (Laptop)
 
 Kako bismo odredili troškove projekta, moramo promatrati resurse koji sudjeluju u izradi. Resurse koje smo mi prikazali su ljudski resursi i računala. Treba napomenuti da za računala nije prikazana amortizacija i troškovi licenci. Sati svakog člana tima variraju zbog mogućnosti da će određeni članovi tima u neko vrijeme biti spriječeni pa će ostali članovi trebati preuzeti taj dio posla. Članovi ne rade svi u isto vrijeme, pa i to utječe na odstupanje procijenjenog vremena rada.
