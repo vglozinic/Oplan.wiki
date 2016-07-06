@@ -72,7 +72,10 @@ Svaki korisnički zahtjev u SCRUM-u se tretira kao „Korisnička priča“. Fun
 
 Release Backlog je početni element SCRUM iteracije. On sadrži prioritet i vrijeme potrebno za svaki dio funkcionalnosti koji treba biti implementiran u trenutnoj verziji. Svaka iteracija se naziva Sprint, što označava vrijeme potrebno da se implementira određen broj korisničkih priča. Dio korisničkih priča koje su u označenom Sprintu se naziva Sprint Backlog.
 
-Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kraju se treba napraviti Sprint Review koji opisuje aplikaciju napravljenu u prethodnom Sprintu. Završetak Sprinta označuje se sa izdanjem koje sadrži sve korisničke priče zadane za taj dio vremena. Grafički prikaz izgledao bi ovako:
+Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kraju se treba napraviti Sprint Review koji opisuje aplikaciju napravljenu u prethodnom Sprintu. Završetak Sprinta označuje se sa izdanjem koje sadrži sve korisničke priče zadane za taj dio vremena. 
+
+<a href="https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Scrum_process.svg/2000px-Scrum_process.svg.png">![Gantogram](https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Scrum_process.svg/2000px-Scrum_process.svg.png)</a>
+
 
 
 ### Marta Fiorencis
