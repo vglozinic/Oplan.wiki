@@ -100,7 +100,7 @@ KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (8h)
 **SPRINT 1 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 1-5 te implementiraju rad s korisnicima.
 
-**Daily Sprint:**<br>
+**Daily SCRUM:**<br>
 Dan 1 – Završen je prikaz korisnika i napravljene su sve forme za prikaz i unos / izmjenu<br>
 Dan 2 – Implementirano dodavanje i mijenjanje korisnika, nije još testirano u potpunosti<br>
 Dan 3 – Napravljena forma za izvještaj, implementirana provjera i brisanje izvještaja<br>
@@ -113,7 +113,7 @@ Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj s
 **SPRINT 2 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju rad s arsenalom.
 
-**Daily Sprint:**<br>
+**Daily SCRUM:**<br>
 Dan 1 – Napravljeno filtriranje i prikaz arsenala po zadanom filteru te uspješno testirano<br>
 Dan 2 – Implementirana dodjela, izmjena dodjele te brisanje dodjele određene stavke arsenala<br>
 Dan 3 – Uspješno testiranje dodjele, izmjene i brisanja, napravljen predložak za čitač teksta<br>
