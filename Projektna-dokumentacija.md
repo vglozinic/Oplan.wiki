@@ -86,7 +86,7 @@ Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kr
 PRODUCT BACKLOG
 Ovdje su prikazane korisničke priče za funkcionalnosti rad s korisnicima i rad s arsenalom.
 
-KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (Xh)
+KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (Xh)<br>
 KP2: Želimo biti u mogućnosti dodati običnog korisnika ili administratora. (Xh)
 KP3: Korisnik se treba moći izmjeniti, no ne smije zaključati aplikaciju. (Xh)
 KP4: Treba moći obrisati korisnika i njegov izvještaj ako on postoji. (Xh)
