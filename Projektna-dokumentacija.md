@@ -108,7 +108,7 @@ Dan 4 – blabla<br>
 Dan 5 – blabla<br>
 
 **Sprint Review:**<br>
-U ovom sprintu završena je funkcionalnost rad s korisnicima. Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj se može generirati za onog korisnika koji ima promjene u dnevniku rada. Korisnici se mogu pregledavati, mijenjati, dodavati i brisati te se mijenjanje ne može napraviti za trenutno prijavljenog korisnika. Ova verzija uspješno je prošla testiranje.
+Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj se može generirati za onog korisnika koji ima promjene u dnevniku rada. Korisnici se mogu pregledavati, mijenjati, dodavati i brisati te se mijenjanje ne može napraviti za trenutno prijavljenog korisnika. 
  
 **SPRINT 2 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju rad s arsenalom.
@@ -121,7 +121,7 @@ Dan 4 – blabla<br>
 Dan 5 – blabla<br>
 
 **Sprint Review:**<br>
-blabla
+Napravljene su forme za pregled, unos / izmjenu te opis opreme. Oprema se može dodjeliti postrojbi, izmjeniti ili obrisati. Prikaz se može filtrirati po opremi ili postrojbi, a detaljniji opis se može pregledati u čitaču teksta. Font i veličina fonta za odabrani opis mogu biti promijenjeni po želji. 
 
 **BURNDOWN CHART**
 
