@@ -106,8 +106,10 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 
 ## 8. Troškovi projekta 
 
-Ljudski resursi: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
-Materijalni resursi: Računalo 1 (PC), Računalo 2 (Laptop), Računalo 3 (PC), Računalo 4 (Laptop)
+**Ljudski resursi**: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
+
+**Materijalni resursi**: Računalo 1 (PC), Računalo 2 (Laptop), Računalo 3 (PC), Računalo 4 (Laptop)
+
 Kako bismo odredili troškove projekta, moramo promatrati resurse koji sudjeluju u izradi. Resurse koje smo mi prikazali su ljudski resursi i računala. Treba napomenuti da za računala nije prikazana amortizacija i troškovi licenci. Sati svakog člana tima variraju zbog mogućnosti da će određeni članovi tima u neko vrijeme biti spriječeni pa će ostali članovi trebati preuzeti taj dio posla. Članovi ne rade svi u isto vrijeme, pa i to utječe na odstupanje procijenjenog vremena rada.
 
 Točne vrijednosti ne mogu se uvijek apsulutno izračunati, no znamo da se najveći dio troškova odnosi na izradu samog programskog rješenja. Troškovi vezani za modeliranje i planiranje projekta su većinom ujednačeni. Službeno vrijeme izrade projekta je 64 dana. Ukljućujući vikende to ispada približno 90 dana ili tri mjeseca. Satnica svakog radnika je 50,40 HRK, a zbrojeni sati u to vrijeme za sve članove tima iznose 1328 sati. Taj broj podijeljen sa brojem djelatnika iznosi približno 148 sati mjesečno. To je niže od standardne norme koja iznosi 176 sati po mjesecu, no pretpostavka je da se ne radi puno radno vrijeme.
