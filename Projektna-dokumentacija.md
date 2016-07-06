@@ -87,34 +87,42 @@ PRODUCT BACKLOG
 Ovdje su prikazane korisničke priče za funkcionalnosti rad s korisnicima i rad s arsenalom.
 
 KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (Xh)<br>
-KP2: Želimo biti u mogućnosti dodati običnog korisnika ili administratora. (Xh)
-KP3: Korisnik se treba moći izmjeniti, no ne smije zaključati aplikaciju. (Xh)
-KP4: Treba moći obrisati korisnika i njegov izvještaj ako on postoji. (Xh)
-KP5: Za svakog korisnika treba biti moguće prikazati njegov dnevnik rada. (Xh)
-KP6: Arsenal se treba moći prikazati i filtrirati po opremi ili po postrojbama. (Xh)
-KP7: Treba biti moguće dodijeliti opremu odabranoj postrojbi. (Xh)
-KP8: Svakoj postrojbi mora se moći promijeniti zamijeniti odabrana oprema. (Xh)
-KP9: Postrojbi se mora moći izbrisati dodjele opreme ako se ona ukine. (Xh)
-KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (Xh)
+KP2: Želimo biti u mogućnosti dodati običnog korisnika ili administratora. (Xh)<br>
+KP3: Korisnik se treba moći izmjeniti, no ne smije zaključati aplikaciju. (Xh)<br>
+KP4: Treba moći obrisati korisnika i njegov izvještaj ako on postoji. (Xh)<br>
+KP5: Za svakog korisnika treba biti moguće prikazati njegov dnevnik rada. (Xh)<br>
+KP6: Arsenal se treba moći prikazati i filtrirati po opremi ili po postrojbama. (Xh)<br>
+KP7: Treba biti moguće dodijeliti opremu odabranoj postrojbi. (Xh)<br>
+KP8: Svakoj postrojbi mora se moći promijeniti zamijeniti odabrana oprema. (Xh)<br>
+KP9: Postrojbi se mora moći izbrisati dodjele opreme ako se ona ukine. (Xh)<br>
+KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (Xh)<br>
 
-SPRINT 1 (5 dana)
+**SPRINT 1 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 1-5 te implementiraju rad s korisnicima.
-Daily Sprint:
-Dan 1 – blabla
-Dan 2 – blabla
-Dan 3 – blabla
-Dan 4 – blabla
-Dan 5 – blabla
-Sprint Review: 
-SPRINT 2 (5 dana)
+
+**Daily Sprint:**<br>
+Dan 1 – blabla<br>
+Dan 2 – blabla<br>
+Dan 3 – blabla<br>
+Dan 4 – blabla<br>
+Dan 5 – blabla<br>
+
+**Sprint Review:**<br>
+blabla
+ 
+**SPRINT 2 (5 dana)**<br>
 U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju rad s arsenalom.
-Daily Sprint:
-Dan 1 – blabla
-Dan 2 – blabla
-Dan 3 – blabla
-Dan 4 – blabla
-Dan 5 – blabla
-Sprint Review:
+
+**Daily Sprint:**<br>
+Dan 1 – blabla<br>
+Dan 2 – blabla<br>
+Dan 3 – blabla<br>
+Dan 4 – blabla<br>
+Dan 5 – blabla<br>
+
+**Sprint Review:**<br>
+blabla
+
 BURNDOWN CHART
 
 
