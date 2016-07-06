@@ -54,10 +54,10 @@ Korisnik se treba prijaviti kako bi koristio aplikaciju te ostale opcije neće b
 
 ### Rad s opremom (Gabriel Ilić)
 
-### Rad s planovima (Marta Fiorencis)
-
+### Izvještaj (Marta Fiorencis)
+<a href="http://tinypic.com?ref=11jbuqu" target="_blank"><img src="http://i68.tinypic.com/11jbuqu.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 ### Simulacija i animacija (Marta Fiorencis)
-
+<a href="http://tinypic.com?ref=xefw1z" target="_blank"><img src="http://i63.tinypic.com/xefw1z.png" border="0" alt="Image and video hosting by TinyPic"></a>
 ## 4. Dijagram klasa
 <a href="http://i.imgur.com/6yLVukx.png">![Dijagram klasa](http://i.imgur.com/6yLVukx.png)</a>
 
