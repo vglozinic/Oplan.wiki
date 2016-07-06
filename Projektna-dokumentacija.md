@@ -55,6 +55,8 @@ Projekt se odvija u tri faze koje su raspoređene kroz 64 dana (25.3.2016. do 22
 
 Prva faza uključuje planiranje projekta. Bez pravilnog planiranja posao bi bio neproduktivan i neorganiziran. Svaki projektni zadatak počinje sastankom tima na kojem se predlažu rješenja i ideje kako pristupiti projektu. Prije toga potrebno je pregledati korisničke zahtjeve koje treba pažljivo proučiti kako kasnije u projektu ne bi bilo problema te kako bi posao bio kvalitetno napravljen. Svaka krivo shvaćena točka mogla bi donjeti troškove i zastoje u izradi projekta. U ovoj fazi se moraju odrediti ključni zadaci i raspodjeliti po članovima. Za projekt se odabiru metode i alati, a zatim se izrađuju projektni i troškovni plan kako bi se ponuda mogla predstaviti naručitelju.
 
+Druga faza obuhvaća modeliranje projekta. Prije implementacije, treba se promisliti o zadatku i izraditi dijagrami koji će predstavljati funkcionalnost sustava. U ovoj fazi se radi tehnička dokumentacija koja se sastoji od dijagrama slučajeva korištenja, klasa, slijeda, aktivnosti i ERA dijagrama. Nakon toga se treba ažurirati dokumentacija i odlučiti koji će podaci biti ispunjeni u bazi podataka. Na kraju se radi implementira baza podataka na udaljenom poslužitelju, radi se protorip i crta se skica grafičkog sučelja aplikacije. Ovo završava modeliranje projekta te se tim ponovno sastaje kako bi počela implementacija.
+
 ### Gantogram
 <a href="http://i.imgur.com/afAv6HK.png">![Gantogram](http://i.imgur.com/afAv6HK.png)</a>
 
