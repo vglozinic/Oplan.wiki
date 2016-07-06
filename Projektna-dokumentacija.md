@@ -101,11 +101,11 @@ KP10: Detalji opreme trebaju se moći prikazati u zasebnom čitaču teksta. (8h)
 U ovaj Release Backlog uključene su korisničke priče 1-5 te implementiraju rad s korisnicima.
 
 **Daily Sprint:**<br>
-Dan 1 – blabla<br>
-Dan 2 – blabla<br>
-Dan 3 – blabla<br>
-Dan 4 – blabla<br>
-Dan 5 – blabla<br>
+Dan 1 – Završen je prikaz korisnika i napravljene su sve forme za prikaz i unos / izmjenu<br>
+Dan 2 – Implementirano dodavanje i mijenjanje korisnika, nije još testirano u potpunosti<br>
+Dan 3 – Napravljena forma za izvještaj, implementirana provjera i brisanje izvještaja<br>
+Dan 4 – Dodano brisanje korisnika, uspješno testirano mijenjanje, brisanje i dodavanje<br>
+Dan 5 – Izvještaj izrađen i spojen sa glavnom formom, završetak rada s korisnicima<br>
 
 **Sprint Review:**<br>
 Napravljene su forme za pregled te dodavanje / izmjenu korisnika, a izvještaj se može generirati za onog korisnika koji ima promjene u dnevniku rada. Korisnici se mogu pregledavati, mijenjati, dodavati i brisati te se mijenjanje ne može napraviti za trenutno prijavljenog korisnika. 
