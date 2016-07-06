@@ -90,9 +90,9 @@ povezivanje s bazom i poslovna logika koja se onda ugrađuje u kod. Aplikacija p
 tjedna kako bi se grubi moduli ispolirali do potpune funkcionalnosti. Kraj ove faze i projekta samoga označava završetak dokumentacije, zadnji sastanak tima i konačna isporuka. 
 
 ### Gantogram
-<a href="http://i.imgur.com/cq4wwB2.png">![Gantogram](http://i.imgur.com/cq4wwB2.png)</a>
+<a href="http://i.imgur.com/afAv6HK.png">![Gantogram](http://i.imgur.com/afAv6HK.png)</a>
 
-Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okvir u grafičkom obliku. U njemu se vide faze projekta, aktivnosti po fazama i resursi dodijeljeni svakoj aktivnosti. Postoje aktivnosti koje se ne mogu napraviti bez da završe neke druge prije toga. Npr. Izrada baze podataka ne može započeti ukoliko nemamo odgovarajući ERA model. Svaki pravokutnik označuje jednu aktivnost sa vremenskim razmakom od počeka do završetka, a tamnije osjenčana polja su vikendi koje ne ubrajamo u uobičajno poslovno vrijeme.
+Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okvir u grafičkom obliku. U njemu se vide faze projekta, aktivnosti po fazama i resursi dodijeljeni svakoj aktivnosti. Postoje aktivnosti koje se ne mogu napraviti bez da završe neke druge prije toga. Npr. izrada baze podataka ne može započeti ukoliko nemamo odgovarajući ERA model. Svaki pravokutnik označuje jednu aktivnost sa vremenskim razmakom od počeka do završetka, a tamnije osjenčana polja su vikendi koje ne ubrajamo u uobičajno poslovno vrijeme.
 
 ## 6. SCRUM metodika
 
@@ -105,9 +105,8 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 ## 7. Ponuda
 
 ## 8. Troškovi projekta 
-<a href="http://i.imgur.com/vD0Ml5l.png">![Sati rada](http://i.imgur.com/vD0Ml5l.png)</a>
 
-Ovdje su prikazani resursci, njihovo početno i završno vrijeme, te sati rada koji su im zadani. Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu 
+Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu 
 
 rada, te za njih nije uključena amortizacija i troškovi koje stvaraju. Sati koji su uloženi nisu jednaki za svakog člana tima zato jer su svakom članu date određene aktivnosti koje treba 
 
