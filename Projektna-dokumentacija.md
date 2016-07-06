@@ -83,7 +83,7 @@ Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kr
 
 ### Vedran Gložinić
 
-PRODUCT BACKLOG
+**PRODUCT BACKLOG**<br>
 Ovdje su prikazane korisničke priče za funkcionalnosti rad s korisnicima i rad s arsenalom.
 
 KP1: Želimo moći pregledati sve korisnike u našoj aplikaciji. (Xh)<br>
@@ -123,7 +123,7 @@ Dan 5 – blabla<br>
 **Sprint Review:**<br>
 blabla
 
-BURNDOWN CHART
+**BURNDOWN CHART**
 
 
 
