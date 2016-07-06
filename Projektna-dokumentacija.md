@@ -117,8 +117,8 @@ U ovaj Release Backlog uključene su korisničke priče 6-10 te implementiraju r
 Dan 1 – Napravljeno filtriranje i prikaz arsenala po zadanom filteru te uspješno testirano<br>
 Dan 2 – Implementirana dodjela, izmjena dodjele te brisanje dodjele određene stavke arsenala<br>
 Dan 3 – Uspješno testiranje dodjele, izmjene i brisanja, napravljen predložak za čitač teksta<br>
-Dan 4 – blabla<br>
-Dan 5 – blabla<br>
+Dan 4 – Završen i uređen čitač teksta za pojedinu opremu, uspješno testiran te uklopljen u prikaz<br>
+Dan 5 – Funkcionalnosti spojene, uspješno testirane i završen rad s arsenalom<br>
 
 **Sprint Review:**<br>
 Napravljene su forme za pregled, unos / izmjenu te opis opreme. Oprema se može dodjeliti postrojbi, izmjeniti ili obrisati. Prikaz se može filtrirati po opremi ili postrojbi, a detaljniji opis se može pregledati u čitaču teksta. Font i veličina fonta za odabrani opis mogu biti promijenjeni po želji. 
