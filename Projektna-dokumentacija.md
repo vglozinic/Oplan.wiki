@@ -66,6 +66,15 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 
 ## 6. SCRUM
 
+SCRUM je naziv za agilni pristup razvoju softwarea. Kako bi lakše uskladili rad i zahtjeve korisnika, SCRUM koristi nekoliko važnih stavaka koje poboljšavaju produktivnost te u svakoj iteraciji daju proizvod koji se može isporučiti. 
+
+Svaki korisnički zahtjev u SCRUM-u se tretira kao „Korisnička priča“. Funkcionalnosti su tako scenariji koji naručioc daje nama kako bi mu što točnije napravili proizvod. Kolekcija korisničkih priča zove se Product Backlog, što je skupina svih funkcionalnosti tj. korisničkih priča koje naručioc želi vidjeti u svojoj aplikaciji. U ovom projektu zbog male veličine svaki od članova tima ima sve uloge SCRUM procesa te zapravo virtualizira SCRUM tim.
+
+Release Backlog je početni element SCRUM iteracije. On sadrži prioritet i vrijeme potrebno za svaki dio funkcionalnosti koji treba biti implementiran u trenutnoj verziji. Svaka iteracija se naziva Sprint, što označava vrijeme potrebno da se implementira određen broj korisničkih priča. Dio korisničkih priča koje su u označenom Sprintu se naziva Sprint Backlog.
+
+Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kraju se treba napraviti Sprint Review koji opisuje aplikaciju napravljenu u prethodnom Sprintu. Završetak Sprinta označuje se sa izdanjem koje sadrži sve korisničke priče zadane za taj dio vremena. Grafički prikaz izgledao bi ovako:
+
+
 ### Marta Fiorencis
 
 ### Vedran Gložinić
