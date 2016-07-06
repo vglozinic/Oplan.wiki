@@ -106,28 +106,11 @@ Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okv
 
 ## 8. Troškovi projekta 
 
-Resursi koje promatramo su ljudski resursi. Računala su ovdje samo kako bi prikazala količinu 
+Ljudski resursi: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
+Materijalni resursi: Računalo 1 (PC), Računalo 2 (Laptop), Računalo 3 (PC), Računalo 4 (Laptop)
+Kako bismo odredili troškove projekta, moramo promatrati resurse koji sudjeluju u izradi. Resurse koje smo mi prikazali su ljudski resursi i računala. Treba napomenuti da za računala nije prikazana amortizacija i troškovi licenci. Sati svakog člana tima variraju zbog mogućnosti da će određeni članovi tima u neko vrijeme biti spriječeni pa će ostali članovi trebati preuzeti taj dio posla. Članovi ne rade svi u isto vrijeme, pa i to utječe na odstupanje procijenjenog vremena rada.
 
-rada, te za njih nije uključena amortizacija i troškovi koje stvaraju. Sati koji su uloženi nisu jednaki za svakog člana tima zato jer su svakom članu date određene aktivnosti koje treba 
+Točne vrijednosti ne mogu se uvijek apsulutno izračunati, no znamo da se najveći dio troškova odnosi na izradu samog programskog rješenja. Troškovi vezani za modeliranje i planiranje projekta su većinom ujednačeni. Službeno vrijeme izrade projekta je 64 dana. Ukljućujući vikende to ispada približno 90 dana ili tri mjeseca. Satnica svakog radnika je 50,40 HRK, a zbrojeni sati u to vrijeme za sve članove tima iznose 1328 sati. Taj broj podijeljen sa brojem djelatnika iznosi približno 148 sati mjesečno. To je niže od standardne norme koja iznosi 176 sati po mjesecu, no pretpostavka je da se ne radi puno radno vrijeme.
 
-obaviti. Ove vrijednosti su približni pokazatelj koliko će sati svaki član tima uložiti na rad. Postoji mogućnost da će neki članovi tima u određenom razdoblju zbog nepredviđenih okolnosti 
+Pomnožimo li broj sati sa satnicom dobit ćemo iznos od 66.931,20 HRK, te je to iznos koji naručioc treba platiti za ovaj projekt pri isporuci. Za tri mjeseca rada, svaki član tima ostvaruje neto zaradu od 7436,80 HRK po mjesecu. Uzeći u obzir stopu prireza za Varaždinsku županiju te poreze koji su na snazi datuma 28. 4. 2016. ispada da će neto zarada za svakog člana tima mjesečno iznositi 5595,00 HRK bez doprinosa (izvor: www.rrif.hr). S obzirom da se prosječne plaće kreću između 8500.00 HRK i 9000.00 HRK (izvor: www.dzs.hr) ovo je prihvatljiva cijena za manju količinu rada i stupanj iskustva koji članovi tima posjeduju.
 
-biti spriječeni, pa će ostali morati preuzeti taj dio posla. Svi članovi tima isto tako ne rade uvijek skupa jer se neki poslovi preklapaju, pa i to utječe na odstupanje procijenjenog rada. 
-
-Kao što znamo, stvarne vrijednosti se nikada ne mogu potpuno točno predvidjeti, no ovo je dovoljno blizu kako bi se mogao izraditi račun troškova. Najveći dio troškova se odnosi na izradu 
-
-samog rješenja, tj. implementaciju aplikacije. Troškovi vezani za modeliranje i planiranje projekta su uglavnom ujednačeni.
-
-Službeno vrijeme projekta su 64 radna dana. Ako u to vrijeme uključimo vikende to će iznositi približno 90 dana, tj. tri mjeseca. Satnica svakog radnika je 50,40 HRK, a zbrojeni sati u tih 90 
-
-dana iznose za sve članove tima 1056 sati. Podijelimo li taj broj s brojem djelatnika, dobit ćemo da član tima u mjesecu radi otprilike 118 sati. To je niže od norme koja iznosi 176 sati po 
-
-mjesecu, no pretpostavka je da se ne radi puno radno vrijeme na samo ovom projektu.
-
-Pomnožimo li broj sati sa satnicom dobit ćemo iznos od 53,222.40 HRK, te je to iznos koji naručioc mora platiti za ovaj projekt pri isporuci. Za tri mjeseca rada, svaki član tima ostvaruje 
-
-neto zaradu od 5913,60 HRK po mjesecu. Uzeći u obzir stopu prireza za Varaždinsku županiju te poreze koji su na snazi datuma 28.4.2016. ispada da će neto zarada za svakog člana tima mjesečno 
-
-iznositi 4449,60 HRK, te ovo ne uračunava doprinose (izvor: www.rrif.hr). S obzirom da se prosječne plaće kreću između 8500.00 HRK i 9000.00 HRK (izvor: www.dzs.hr)  ovo je prihvatljiva cijena 
-
-za manju količinu rada i stupanj iskustva koji članovi tima posjeduju.
