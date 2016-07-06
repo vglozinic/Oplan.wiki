@@ -5,7 +5,7 @@
 * [Vremenski tijek](#5-vremenski-tijek)
   * [Popis aktivnosti](##popis-aktivnosti)
   * [Gantogram](##gantogram)
-* [SCRUM metodika](#6-SCRUM-metodika)
+* [SCRUM](#6-SCRUM)
 * [Ponuda](#7-troskovi-projekta)
 * [Troškovi projekta](#8-troskovi-projekta)
 
@@ -62,7 +62,7 @@ Druga faza obuhvaća modeliranje projekta. Prije implementacije, treba se promis
 
 Ovaj dijagram prikazuje svaku aktivnost i njezin naziv stavljenu u vremenski okvir u grafičkom obliku. U njemu se vide faze projekta, aktivnosti po fazama i resursi dodijeljeni svakoj aktivnosti. Postoje aktivnosti koje se ne mogu napraviti bez da završe neke druge prije toga. Npr. izrada baze podataka ne može započeti ukoliko nemamo odgovarajući ERA model. Svaki pravokutnik označuje jednu aktivnost sa vremenskim razmakom od počeka do završetka, a tamnije osjenčana polja su vikendi koje ne ubrajamo u uobičajno poslovno vrijeme.
 
-## 6. SCRUM metodika
+## 6. SCRUM
 
 ### Marta Fiorencis
 
