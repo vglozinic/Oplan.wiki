@@ -124,9 +124,7 @@ Dan 5 – Funkcionalnosti spojene, uspješno testirane i završen rad s arsenalo
 Napravljene su forme za pregled, unos / izmjenu te opis opreme. Oprema se može dodjeliti postrojbi, izmjeniti ili obrisati. Prikaz se može filtrirati po opremi ili postrojbi, a detaljniji opis se može pregledati u čitaču teksta. Font i veličina fonta za odabrani opis mogu biti promijenjeni po želji. 
 
 **BURNDOWN CHART**
-
-
-
+<a href="http://i.imgur.com/bXwHqEf.png">![Ponuda](http://i.imgur.com/bXwHqEf.png)</a>
 
 ### Gabriel Ilić
 
