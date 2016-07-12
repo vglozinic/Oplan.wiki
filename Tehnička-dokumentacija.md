@@ -23,7 +23,7 @@ Svaka postrojba može imati jedan model opreme. Postrojbe su u ovakom pojednosta
 MORH
 
 ## 2. Use-case dijagram
-U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
+U virtualnom opisu projekta osmislili smo devet slučajeva korištenja:
 
 * **Prijava** – korisnik se mora prijaviti koristeći identificirajuće podatke kako bi mogao krenuti u rad s aplikacijom
 * **Rad s arsenalom** – omogućuje prikaz arsenala po postrojbi ili opremi, omogućuje dodjelu opreme postrojbi te izmjenu i uklanjanje opreme iz arsenala
@@ -33,6 +33,7 @@ U virutalnom opisu projekta osmislili smo osam slučajeva korištenja:
 * **Rad s postrojbama** – prikazuje sve postrojbe u obliku naziva vrste i tipa, moguće dodavanje, mijenjanje i brisanje postrojbe
 * **Rad s korisnicima** - prikazuje sve trenutne korisnike i njihovu korisničku ulogu, moguće dodavanje, izmjena i brisanje korisnika
 * **Prikaz izvještaja** - može biti generiran za dnevnik rada pojednog korisnika, popis opreme odabrane postrojbe i konačno stanje postrojbi pri završetku animacije
+* **Statistika** - prikazana za količinu vojne opreme za pojedine zemlje
 
 <a href="http://i.imgur.com/oKmH8dY.png">![Use Case dijagram](http://i.imgur.com/oKmH8dY.png)</a>
 
