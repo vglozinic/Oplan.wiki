@@ -51,8 +51,10 @@ Korisnik se treba prijaviti kako bi koristio aplikaciju te ostale opcije neće b
 <a href="http://i.imgur.com/LtGSBSe.png">![DA3](http://i.imgur.com/LtGSBSe.png)</a>
 
 ### Rad s postrojbama (Gabriel Ilić)
+<a href="http://i.imgur.com/WsMl9px.png">![DA4](http://i.imgur.com/WsMl9px.png)</a>
 
 ### Rad s opremom (Gabriel Ilić)
+<a href="http://i.imgur.com/eMaSoRW.png">![DA5](http://i.imgur.com/eMaSoRW.png)</a>
 
 ### Izvještaj (Marta Fiorencis)
 <a href="http://tinypic.com?ref=11jbuqu" target="_blank"><img src="http://i68.tinypic.com/11jbuqu.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
