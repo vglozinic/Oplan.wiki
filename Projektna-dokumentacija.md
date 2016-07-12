@@ -128,6 +128,15 @@ Napravljene su forme za pregled, unos / izmjenu te opis opreme. Oprema se može 
 
 ### Gabriel Ilić
 
+**PRODUCT BACKLOG**<br>
+U product backlog-u ću prikazati korisničke priče vezane uz rad s postrojbama i rad s opremom.
+
+KP1: Administrator treba moći vidjeti popis svih postrojbi iz baze podataka. (3h)
+KP2: Administratoru treba biti omogućeno dodavanje novih postrojbi. (4h)
+KP3: Administrator treba moći izmijeniti odabranu postrojbu, pri čemu se provjerava da nakon izmjene ne postoji preklapanje s nekom postojećom postrojbom. (6h)
+KP4: Administratoru treba biti omogućeno brisanje posrtojbi, ali samo ako se odabrana postrojba ne nalazi ni na jednom planu i nije joj dodijeljena nijedna oprema. (5h)
+KP5: Administrator može vidjeti izvještaj koji prikazuje koju opremu posjeduje odabrana postrojba. (4h)
+
 ## 7. Ponuda
 
 <a href="http://i.imgur.com/VmfWzJY.png">![Ponuda](http://i.imgur.com/VmfWzJY.png)</a>
