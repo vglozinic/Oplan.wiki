@@ -142,6 +142,19 @@ KP8: Korisnik treba moći izmijeniti odabranu vojnu opremu, s tim da nakon izmje
 KP9: Korisniku treba biti omogućeno brisanje vojne opreme, ali samo ako odabrana oprema nije dodijeljena nijednoj postrojbi. (4h)<br>
 KP10: Korisnik može vidjeti statistički prikaz vojne opreme po zemljama u obliku grafa. (6h)<br>
 
+**SPRINT 1 (5 dana)**<br>
+Ovaj Release Backlog uključuje prvih 5 korisničkih priča, pri čemu obuhvaća funkcionalnost vezanu uz rad s postrojbama.
+
+**Daily SCRUM:**<br>
+1. dan – Napravljen je dizajn formi i implementirana je mogućnost prikaza svih postrojbi<br>
+2. dan – Implementirana je i testirana funkcionalnost dodavanja novih postrojbi<br>
+3. dan – Implementirane su mogućnosti izmjene i brisanja postrojbi<br>
+4. dan – Napravljen je dizajn forme te dataset za izvještaj, u potpunosti je testiran CRUD za rad s postrojbama<br>
+5. dan – Implementirana je i testirana funkcionalnost vezana uz prikaz izvještaja<br>
+
+**Sprint Review:**<br>
+Napravljene su forme i implementirane funkcionalnosti koje omogućuju CRUD za rad s postrojbama, pri čemu su te opcije u aplikaciji vidljive samo administratorima. Također je implementiran i izvještaj koji služi za prikaz opreme po postrojbama.
+
 ## 7. Ponuda
 
 <a href="http://i.imgur.com/VmfWzJY.png">![Ponuda](http://i.imgur.com/VmfWzJY.png)</a>
