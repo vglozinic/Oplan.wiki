@@ -35,7 +35,7 @@ U virtualnom opisu projekta osmislili smo devet slučajeva korištenja:
 * **Prikaz izvještaja** - može biti generiran za dnevnik rada pojednog korisnika, popis opreme odabrane postrojbe i konačno stanje postrojbi pri završetku animacije
 * **Statistika** - prikazana za količinu vojne opreme za pojedine zemlje
 
-<a href="http://i.imgur.com/oKmH8dY.png">![Use Case dijagram](http://i.imgur.com/oKmH8dY.png)</a>
+<a href="http://i.imgur.com/ug90WFD.png">![Use Case dijagram](http://i.imgur.com/ug90WFD.png)</a>
 
 **Opis dijagrama use-case**
 
