@@ -155,6 +155,19 @@ Ovaj Release Backlog uključuje prvih 5 korisničkih priča, pri čemu obuhvaća
 **Sprint Review:**<br>
 Napravljene su forme i implementirane funkcionalnosti koje omogućuju CRUD za rad s postrojbama, pri čemu su te opcije u aplikaciji vidljive samo administratorima. Također je implementiran i izvještaj koji služi za prikaz opreme po postrojbama.
 
+**SPRINT 2 (5 dana)**<br>
+Ovaj Release Backlog uključuje korisničke priče 6 - 10, pri čemu obuhvaća funkcionalnost vezanu uz rad s opremom.
+
+**Daily SCRUM:**<br>
+1. dan – Napravljen je dizajn formi i implementirane su mogućnosti prikaza i dodavanja vojne opreme<br>
+2. dan – Implementirane su mogućnosti izmjene i brisanja vojne opreme<br>
+3. dan – U potpunosti je testiran CRUD za rad s opremom te je napravljen dizajn forme za prikaz statistike<br>
+4. dan – Implementirana je funkcionalnost za statistički prikaz podataka u obliku grafa<br>
+5. dan – Izmijenjen je dizajn i testirana funkcionalnost za prikaz statistike<br>
+
+**Sprint Review:**<br>
+Napravljene su forme i implementirane funkcionalnosti koje omogućuju CRUD za rad s opremom, pri čemu su navedene opcije dostupne administratorima i običnim korisnicima. Osim toga, implementiran je i statistički prikaz vojne opreme po zemljama u obliku grafa.
+
 ## 7. Ponuda
 
 <a href="http://i.imgur.com/VmfWzJY.png">![Ponuda](http://i.imgur.com/VmfWzJY.png)</a>
