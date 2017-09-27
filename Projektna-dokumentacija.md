@@ -78,9 +78,6 @@ Kod nas će Daily Scrum biti kratak opis rada koji se dogodilo u tom danu. Na kr
 (Izvor: https://en.wikipedia.org/wiki/Scrum_(software_development))
 
 
-
-### Marta Fiorencis
-
 ### Vedran Gložinić
 
 **PRODUCT BACKLOG**<br>
