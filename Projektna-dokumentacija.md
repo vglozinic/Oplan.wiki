@@ -165,11 +165,7 @@ Ovaj Release Backlog uključuje korisničke priče 6 - 10, pri čemu obuhvaća f
 **Sprint Review:**<br>
 Napravljene su forme i implementirane funkcionalnosti koje omogućuju CRUD za rad s opremom, pri čemu su navedene opcije dostupne administratorima i običnim korisnicima. Osim toga, implementiran je i statistički prikaz vojne opreme po zemljama u obliku grafa.
 
-## 7. Ponuda
-
-<a href="http://i.imgur.com/VmfWzJY.png">![Ponuda](http://i.imgur.com/VmfWzJY.png)</a>
-
-## 8. Troškovi projekta 
+## 7. Troškovi projekta 
 
 **Ljudski resursi**: Marta Fiorencis, Vedran Gložinić, Gabriel Ilić
 
