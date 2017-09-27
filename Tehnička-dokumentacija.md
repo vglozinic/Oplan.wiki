@@ -7,7 +7,7 @@
 ## 1. Korisnički zahtjevi
 Kako bismo što bolje simulirali naručioca odlučili smo prikazati virtualni upit za posao koji sadrži objašnjenje naručioca za zadani projekt.
 
-**Klijent**: Ministarstvo Obrane Republike Hrvatske
+**Klijent**: Stožer vojnih snaga države naručioca
 
 **Predmet**:  Izrada aplikacije za vojno strateško planiranje
 
@@ -20,7 +20,7 @@ Svaka postrojba može imati jedan model opreme. Postrojbe su u ovakom pojednosta
 
 **Rok izrade**:  11. 7. 2016.
 
-MORH
+VSN
 
 ## 2. Use-case dijagram
 U virtualnom opisu projekta osmislili smo devet slučajeva korištenja:
