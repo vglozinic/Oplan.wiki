@@ -3,7 +3,9 @@ OPLAN je aplikacija koja služi vojnim analitičarima u strateškom vojnom plani
 
 ## Članovi tima
 Marta Fiorencis
+
 Vedran Gložinić
+
 Gabriel Ilić
 
 ## Dokumentacija aplikacije
