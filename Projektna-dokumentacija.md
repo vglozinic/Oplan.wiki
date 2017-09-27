@@ -6,8 +6,7 @@
   * [Popis aktivnosti](##popis-aktivnosti)
   * [Gantogram](##gantogram)
 * [SCRUM](#6-SCRUM)
-* [Ponuda](#7-troskovi-projekta)
-* [Troškovi projekta](#8-troskovi-projekta)
+* [Troškovi projekta](#7-troskovi-projekta)
 
 ## 1. Ukratko o zadatku 
 U ovom projektnom zadatku cilj je prepoznati i primjeniti metode i metodike razvoja programskog inžinjerstva na stvarnom primjeru. Programsko rješenje i projektna dokumentacija sadržavat će sve informacije vezane uz tehnike i postupke vezane uz razvoj projekta na kolegiju „Programsko Inžinjerstvo“. Naš zadatak bio je proučiti inžinjersku metodologiju te prema njoj osmisliti i razviti aplikaciju koja će simulirati isporučeno programsko rješenje za virtualnog kupca. Svaki korak našeg razvoja bit će detaljno i pravilno dokumentiram te potkrijepljen korisničkim pričama, dijagramima, izračunima i dokumentacijom. 
