@@ -20,7 +20,7 @@ Svaka postrojba može imati jedan model opreme. Postrojbe su u ovakom pojednosta
 
 **Rok izrade**:  11. 7. 2016.
 
-VSN
+MVSN
 
 ## 2. Use-case dijagram
 U virtualnom opisu projekta osmislili smo devet slučajeva korištenja:
